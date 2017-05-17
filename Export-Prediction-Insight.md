@@ -1,4 +1,4 @@
-You can download the prediction insight result from the API.
+You can download the prediction insight results from the API.
 
 ### API Information
 
