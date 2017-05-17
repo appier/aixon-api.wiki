@@ -1,3 +1,5 @@
+# The format of the Customized Data Upload
+
 The Customized Data Upload API allows you to upload CSV file or JSON data containing CRM data to your account. Please read the following instructions to help you use this API.
 
 ## About customuid
@@ -15,7 +17,7 @@ You can also include more columns containing other CRM fields. Please include pr
 Prefix **`txt_`** indicates this field is a text entry, for example, gender, city, or age group. When you add an API uploaded data into AIXON's brain prediction template, you can use those column type with prefix **`txt_`** to further segment the data. For example, you can use `txt_gender` and value = `Female` to select only female customers in this CRM data set to run prediction. 
 
 ### Numeric fields
-Prefix **`num_`** indicates this field is a numeric entry, for example, order amounts(`num_order_amount`) or order items(`num_order_items`).
+Prefix **`num_`** indicates this field is a numeric entry, for example, order amounts (`num_order_amount`) or order items (`num_order_items`).
 
 ### Goals fields
 To help prediction template work, please make sure the column name include prefix **`goal_`** in it. We allow those prefixes currently:
@@ -37,3 +39,28 @@ You can upload the customized data file with those prefixes, for example: `goal_
 
 #### The purposes of goals
 Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
+
+# Create a New API Upload Data
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PUT 
+**URI** | /csv-upload
+
+### Description
+Create a new data node and upload its data at the same time.
+
+# Update an Existing Data
+## Overwrite Existing Data
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PUT 
+**URI** | /csv-upload/{resourceId}
+
+### Description
+You can use PUT /csv-upload/{resourceId} to overwrite an existing data. {resourceId} here is the resourceId you got before when creating a new API Upload data.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The column counts, names and orders must be exactly the same with what you uploaded before. If they are different, please use Create a New API Upload Data instead.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The operation will overwrite the existing data.
