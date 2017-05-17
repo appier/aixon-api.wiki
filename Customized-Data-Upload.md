@@ -56,6 +56,7 @@ c001,XXXXXXXX-XXXX-XXXX-XXXX-777777777777,xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 c002,,yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy,tainan,3,25,,1
 c003,YYYYYYYY-YYYY-YYYY-YYYY-888888888888,,tainan,0,25,0,0
 ```
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, `emailsha256` and `googleuid` are allowed multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1,email2"`
 
 # Create a New API Upload Data
 ### API Information
