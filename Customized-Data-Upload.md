@@ -40,6 +40,9 @@ You can upload the customized data file with those prefixes, for example: `goal_
 #### The purposes of goals
 Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
 
+## Example
+
+
 # Create a New API Upload Data
 ### API Information
 
@@ -64,3 +67,16 @@ Name | Value
 You can use PUT /csv-upload/{resourceId} to overwrite an existing data. {resourceId} here is the resourceId you got before when creating a new API Upload data.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The column counts, names and orders must be exactly the same with what you uploaded before. If they are different, please use Create a New API Upload Data instead.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The operation will overwrite the existing data.
+
+## Incremental Update
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PATCH 
+**URI** | /csv-upload/{resourceId}
+
+### Description
+You can use PATCH /csv-upload/{resourceId} to manage incremental data update. resourceId here is the resource_ID you got before when creating a new API Upload data.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The column counts, names and orders must be exactly the same with what you uploaded before. If they are different, please use Create a New API Upload Data instead.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The data will be merged to existing data node based on `customuid`
