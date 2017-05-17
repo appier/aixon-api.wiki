@@ -1,7 +1,7 @@
 You can use a **`HTTP GET`** to query all available resources.
 
 ### Get All Category Resources 
-Category resource is the category mapping for your website data. For example, if your website is an EC site with three product levels of hierarchy.
+You can use the API to get all related **`category`** APIs you are allowed to use.
 
 Example:
 > Request
@@ -33,8 +33,8 @@ Example:
 > }
 > ```
 
-### Get All Product Category Resources 
-Product category resource is mapping table to associate product and category.
+### Get All Product Category Resources
+You can use the API to get all related **`product-category`** APIs you are allowed to use.
 
 Example:
 > Request
@@ -67,7 +67,7 @@ Example:
 > ```
 
 ### Uploaded Custom Files
-You can upload your custom CRM data to AXION platform. After uploading, you can use the API to get all the related resources.
+You can use the API to get all related **`csv-upload`** APIs you are allowed to use.
 
 Example:
 > Request
