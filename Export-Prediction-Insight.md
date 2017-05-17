@@ -5,4 +5,4 @@ You can download the prediction insight result from the API.
 Name | Value
 --- | ---
 **HTTP Method** | GET 
-**URI** | /api_download/v1/output/{resourceId}
+**URL** | http://${api-url}/api_download/v1/output/{resourceId}
