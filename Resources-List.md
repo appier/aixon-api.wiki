@@ -67,3 +67,50 @@ Example:
 > ```
 
 ### Uploaded Custom Files
+You can upload your custom CRM data to AXION platform. After uploading, you can use the API to get all the related resources.
+
+Example:
+> Request
+> ```bash
+> curl -v "http://${api-url}/api_upload/v1/csv-upload" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "Content-Type: application/json; charset=utf-8"
+> ```
+> Response
+> ```javascript
+> {
+>   "message": [
+>     {
+>       "DESCRIPTION": "GET all csv-upload resources", 
+>       "SUPPORT_METHODS": [
+>         "GET"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload"
+>     }, 
+>     {
+>       "DESCRIPTION": "Create a new CSV Upload node", 
+>       "SUPPORT_METHODS": [
+>         "PUT"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload"
+>     }, 
+>     {
+>       "DESCRIPTION": "Upload csv data data_id_1: test_data_one", 
+>       "SUPPORT_METHODS": [
+>         "PUT", 
+>         "PATCH"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload/data_id_1"
+>     }, 
+>     {
+>       "DESCRIPTION": "Upload csv data data_id_2: test_data_two", 
+>       "SUPPORT_METHODS": [
+>         "PUT", 
+>         "PATCH"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload/data_id_2"
+>     }
+>   ], 
+>   "status": "success"
+> }
+```
