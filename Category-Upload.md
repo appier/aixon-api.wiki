@@ -8,7 +8,7 @@ Update resourceId's category hierarchy.
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URI** | /category/{resourceId} 
+**URL** | http://${api-url}/api_upload/v1//category/{resourceId}
 
 ### Description
 
