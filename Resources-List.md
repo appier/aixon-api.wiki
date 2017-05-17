@@ -35,3 +35,33 @@ Example:
 
 ### Get All Product Category Resources 
 Product category resource is mapping table to associate product and category.
+
+Example:
+> Request
+> ```bash
+> curl -v "http://${api-url}/api_upload/v1/product-category" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "Content-Type: application/json; charset=utf-8"
+> ```
+> Response
+> ```javascript
+> {
+>   "message": [
+>     {
+>       "DESCRIPTION": "GET all product-category resources", 
+>       "SUPPORT_METHODS": [
+>         "GET"
+>       ], 
+>       "URL": "/api_upload/v1/product-category"
+>     }, 
+>     {
+>       "DESCRIPTION": "Upload product category mapping for demo.com.tw", 
+>       "SUPPORT_METHODS": [
+>         "PUT"
+>       ], 
+>       "URL": "/api_upload/v1/product-category/demo.com.tw"
+>     }
+>   ], 
+>   "status": "success"
+> }
+> ```
