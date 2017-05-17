@@ -1,7 +1,14 @@
 You can use a **`HTTP GET`** to query all available resources.
 
-### Get All Category Resources 
+## Get All Category Resources 
 You can use the API to get all related **`category`** APIs you are allowed to use.
+
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PUT 
+**URL** | http://${api-url}/api_upload/v1/category
 
 Example:
 > Request
@@ -33,8 +40,15 @@ Example:
 > }
 > ```
 
-### Get All Product Category Resources
+## Get All Product Category Resources
 You can use the API to get all related **`product-category`** APIs you are allowed to use.
+
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PUT 
+**URL** | http://${api-url}/api_upload/v1/product-category
 
 Example:
 > Request
@@ -66,8 +80,15 @@ Example:
 > }
 > ```
 
-### Uploaded Customized Files
+## Uploaded Customized Files
 You can use the API to get all related **`csv-upload`** APIs you are allowed to use.
+
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PUT 
+**URL** | http://${api-url}/api_upload/v1/cvs-upload
 
 Example:
 > Request
