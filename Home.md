@@ -11,4 +11,4 @@ The data you can import to AXION platform:
     > You can upload your customized data in CSV or JSON format to AXION platform to utilize AXION's artificial intelligence feature.
 
 The data you can export from AXION platform:
-* Custom data insight results
+* Customized data insight results
