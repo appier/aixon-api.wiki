@@ -1,5 +1,3 @@
-# Overview
-
 The AIXON Open API provides customers with access to import and update data to Appier AIXON Platform.
 
 Using this Open API, you can query resources, import and export data.
