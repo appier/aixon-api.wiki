@@ -66,7 +66,7 @@ Example:
 > }
 > ```
 
-### Uploaded Custom Files
+### Uploaded Customized Files
 You can use the API to get all related **`csv-upload`** APIs you are allowed to use.
 
 Example:
