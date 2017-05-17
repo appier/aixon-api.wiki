@@ -1,0 +1,1 @@
+[Home](.) | Copyright © 2017 Appier.com
