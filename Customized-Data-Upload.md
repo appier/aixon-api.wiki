@@ -1,3 +1,12 @@
+* [The format of the Customized Data Upload](#the-format-of-the-customized-data-upload)
+* [Example](#example)
+* [Create a New API Upload Data](#create-a-new-api-upload-data)
+* [Update an Existing Data](#update-an-existing-data)
+    * [Overwrite an Existing Data](#overwrite-an-existing-data)
+    * [Incremental Update](#incremental-update)
+
+***
+
 # The format of the Customized Data Upload
 
 The Customized Data Upload API allows you to upload CSV file or JSON data containing CRM data to your account. Please read the following instructions to help you use this API.
@@ -55,7 +64,7 @@ Name | Value
 Create a new data node and upload its data at the same time.
 
 # Update an Existing Data
-## Overwrite Existing Data
+## Overwrite an Existing Data
 ### API Information
 
 Name | Value
