@@ -8,7 +8,7 @@ Update resourceId's product and category relationship.
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URI** | /product-category/{resourceId} 
+**URL** | http://${api-url}/api_upload/v1//product-category/{resourceId}
 
 ### Description
 
