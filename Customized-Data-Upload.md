@@ -1,4 +1,4 @@
-* [The format of the Customized Data Upload](#the-format-of-the-customized-data-upload)
+* [The Format of the Customized Data Upload](#the-format-of-the-customized-data-upload)
 * [Example](#example)
 * [Create a New API Upload Data](#create-a-new-api-upload-data)
 * [Update an Existing Data](#update-an-existing-data)
@@ -50,7 +50,12 @@ You can upload the customized data file with those prefixes, for example: `goal_
 Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
 
 ## Example
-
+```csv
+customuid,idfa,emailsha256,txt_area,num_click_num,num_pageview,goal_loyal_food,goal_loyal_toy
+c001,XXXXXXXX-XXXX-XXXX-XXXX-777777777777,xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,taipei,1,10,0,1
+c002,,yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy,tainan,3,25,,1
+c003,YYYYYYYY-YYYY-YYYY-YYYY-888888888888,,tainan,0,25,0,0
+```
 
 # Create a New API Upload Data
 ### API Information
