@@ -1,3 +1,3 @@
 # AXION API Document
 * [Overview](.)
-* [The Basic](the_basic)
+* [The Basic](The Basics)
