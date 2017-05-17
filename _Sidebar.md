@@ -8,3 +8,4 @@
 ### Upload Data
 * [Category Data Upload](Category-Upload)
 * [Product Category Upload](Product-Category-Upload)
+* [Customized Data Upload](Customized-Data-Upload)
