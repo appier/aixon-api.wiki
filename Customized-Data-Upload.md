@@ -28,12 +28,12 @@ To help prediction template work, please make sure the column name include prefi
 * goal_click
 * goal_pageview
 
-You can upload the customized data file with those prefix, for example: `goal_loyal_food`, `goal_loyal_toy`
+You can upload the customized data file with those prefixes, for example: `goal_loyal_food`, `goal_loyal_toy`
 
 #### Goal values
 * 1 indicates that the `customuid` entry that meets the goal definition.
 * 0 indicates that the customuid entry does not meet the goal definition.
 * Please leave the entry blank if no record of that `customuid` meets the goal definition or not. 
 
-#### Goals purposes
-Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`
+#### The purposes of goals
+Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
