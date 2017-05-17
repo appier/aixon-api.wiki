@@ -1,4 +1,4 @@
-Before you start to update category mapping or product category mapping, you should have the **`resourceId`** (the siteid provided to you from Appier Technical Support team when you start to implement tracking tag in your website). If you don’t know the **`resourceId`**, please contact your account manager. 
+Before you start to update category mapping data, you should have the **`resourceId`** (the siteid provided to you from Appier Technical Support team when you start to implement tracking tag in your website). If you don’t know the **`resourceId`**, please contact your account manager. 
 
 ## Update Category Hierarchy
 Update resourceId's category hierarchy.
