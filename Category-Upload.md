@@ -1,9 +1,18 @@
 Before you start to update category mapping or product category mapping, you should have the **`resourceId`** (the siteid provided to you from Appier Technical Support team when you start to implement tracking tag in your website). If you don’t know the **`resourceId`**, please contact your account manager. 
 
-## Update Category Hierarchy 
+## Update Category Hierarchy
 Update resourceId's category hierarchy.
 
-You can use **`PUT /category/{resourceId}`** to update the category mapping. AIXON API supports CSV file upload or using JSON data to update category mapping, The following columns and orders are mandatory: category_id, category_name, parent_id.
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PUT 
+**URI** | /category/{resourceId} 
+
+### Description
+
+You can use **`PUT /category/{resourceId}`** to update the category mapping. AIXON API supports CSV file upload or using JSON data to update category mapping, The following columns and orders are mandatory: `category_id`, `category_name`, `parent_id`.
 Here below is a category mapping CSV file example:
 
 ```csv
@@ -18,5 +27,5 @@ c031,the_category_has_two_parents,c001
 c031,the_category_has_two_parents,c002
 ```
 
-* category_id must be unique. 
-* parent_id is the category_id of the prior hierarchy level. You can leave it blank for top level of the category hierarchy.  
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `category_id` must be unique. 
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `parent_id` is the `category_id` of the prior hierarchy level. You can leave it blank for top level of the category hierarchy.  
