@@ -7,8 +7,8 @@ The data you can import to AXION platform:
     > Site category data is the category mapping for your website data.
 * Product and category mapping
     > Product and category mapping data is the mapping table to associate product and category.
-* Custom data with csv or JSON format containing your CRM data. 
-    > You can upload your custom data in CSV or JSON format to AXION platform to utilize AXION's artificial intelligence feature.
+* Customized data with CSV or JSON format containing your CRM data. 
+    > You can upload your customized data in CSV or JSON format to AXION platform to utilize AXION's artificial intelligence feature.
 
 The data you can export from AXION platform:
 * Custom data insight results
