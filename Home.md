@@ -1,6 +1,6 @@
 The AIXON Open APIs provide customers with access to import and update data to Appier AIXON Platform.
 
-Using this Open API, you can query resources, import and export data.
+Using those Open APIs, you can query resources, import and export data.
 
 The data you can import to AXION platform:
 * Site category Data
