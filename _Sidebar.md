@@ -1,6 +1,6 @@
 # AXION API Document
 ### [Overview](.)
-### [The Basic](The-Basics)
+### [The Basics](The-Basics)
 ### [Get Resources List](Resources-List)
 * [Category](Resources-List#get-all-category-resources)
 * [Product Category](Resources-List#get-all-product-category-resources)
