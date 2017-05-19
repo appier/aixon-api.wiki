@@ -49,7 +49,7 @@ Example:
 > ```
 
 
-## Get All Product Category Resources
+l Product Category Resources
 You can use the API to get all related **`product-category`** APIs you are allowed to use.
 
 ### API Information
