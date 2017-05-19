@@ -3,7 +3,7 @@
 ### [The Basics](The-Basics)
 ### [Query Available Resources](Query-Available-Resources)
 * [Category](Query-Available-Resources#get-available-category-resources)
-* [Product Category](Query-Available-Resources#product-category-resources)
+* [Product Category](Query-Available-Resources#get-available-product-category-resources)
 * [Uploaded Custom Files](Resources-List#uploaded-customized-files)
 ### Import Data
 * [Category Data Upload](Category-Upload)
