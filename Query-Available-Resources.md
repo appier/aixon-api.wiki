@@ -1,5 +1,8 @@
 You can use a **`HTTP GET`** to query all available resources.
-Available resources are the category mapping, category product mapping, and customer data you uploaded through Aixon Open API. Each upload data is a resource. 
+Available resources include:
+
+* site ID that you can upload category mapping, category product mapping to support data segmentation and product category analysis in your Aixon account, and 
+* customer data you uploaded through Aixon Open API. Each upload data is a resource. 
 
 
 ## Get All Category Resources 
