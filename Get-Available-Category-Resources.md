@@ -1,4 +1,4 @@
-You can use the API to get all related **`category`** APIs you are allowed to use.
+You can use the API to get all available **`category`** APIs you can upload category mapping info to. The result is the list of URLs, for example **`"URL": "/api_upload/v1/category/site ID"`**, that you can upload their category mapping table to manage those site IDs.
 
 ### API Information
 
