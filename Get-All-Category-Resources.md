@@ -1,4 +1,3 @@
-## Get All Category Resources 
 You can use the API to get all related **`category`** APIs you are allowed to use.
 
 ### API Information
