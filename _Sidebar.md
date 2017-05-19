@@ -1,7 +1,7 @@
 # AXION API Document
 ### [Overview](.)
 ### [The Basics](The-Basics)
-### [Get Resources List](Query Upload Data)
+### [Query Upload Data](Query-Upload-Data)
 * [Category](Resources-List#get-all-category-resources)
 * [Product Category](Resources-List#get-all-product-category-resources)
 * [Uploaded Custom Files](Resources-List#uploaded-customized-files)
