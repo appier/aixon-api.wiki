@@ -4,7 +4,7 @@ Available resources include:
 * site ID that you can upload category mapping, category product mapping to support data segmentation and product category analysis in your Aixon account, and 
 * customer data you uploaded through Aixon Open API. Each upload data is a resource. 
 
-In the next sections, you can use 
+In the next section, you can use 
 
 [Get available site IDs (available resources) to upload category mapping info ](https://github.com/appier/aixon-api/wiki/Get-Available-Category-Resources)
 
