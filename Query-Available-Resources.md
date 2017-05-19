@@ -90,7 +90,7 @@ Example:
 > }
 > ```
 
-## Get Uploaded Customer Data 
+## Get Uploaded Customer Files 
 You can use the API to get all uploaded **`csv-upload`** APIs in your Aixon account.
 
 ### API Information
