@@ -2,7 +2,7 @@ The Aixon Open APIs provide customers with access to import and update data to A
 
 Using those Open APIs, you can query resources, import and export data.
 
-The data you can import to AXION platform:
+**The data you can import to AXION platform:**
 * Site category Data
     > Site category data is the category mapping for your website data.
 * Product and category mapping
@@ -10,11 +10,13 @@ The data you can import to AXION platform:
 * CSV or JSON format containing your CRM data 
     > You can upload your customer data in CSV or JSON format to AXION platform to utilize AXION's prediction capabilities.
 
-The data you can export from AXION platform:
+**The data you can export from AXION platform:**
 * Customer insight data.
 
+
 In next sections, you can find details about:
+
 * [The basics](https://github.com/appier/aixon-api/wiki/The-Basics)
     > Learn more about Aixon Open API and how to get access key to start using Aixon Open APIs.
-
-*[Use HTTP Get to get data you uploaded to Aixon platform before.](https://github.com/appier/aixon-api/wiki/Resources-List)
+*[Check Upload Data in Your Aixon account](https://github.com/appier/aixon-api/wiki/Resources-List)
+    > Use HTTP Get to get the category and customer data (Resource List) you uploaded to Aixon platform. 
