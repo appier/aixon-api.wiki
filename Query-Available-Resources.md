@@ -49,8 +49,11 @@ Example:
 > ```
 
 
-## Product Category Resources
+## Gt Available Product Category Resources
 You can use the API to get all related **`product-category`** APIs you are allowed to use.
+
+You can use the API to get all available **`product-category`** resources you can upload product and category mapping info to. The result is the list of URLs with site IDs, for example **`"URL": "/api_upload/v1/product-category/demo.com.tw"`**, that you can upload the product and category mapping info to that site ID, **`demo.com.tw`**.
+
 
 ### API Information
 
