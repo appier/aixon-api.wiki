@@ -8,7 +8,7 @@ The data you can import to AXION platform:
 * Product and category mapping
     > Product and category mapping data is the mapping table to associate product and category.
 * Customized data with CSV or JSON format containing your CRM data. 
-    > You can upload your customized data in CSV or JSON format to AXION platform to utilize AXION's artificial intelligence feature.
+    > You can upload your customer data in CSV or JSON format to AXION platform to utilize AXION's prediction capabilities.
 
 The data you can export from AXION platform:
-* Customized data insight results
+* Customer insight data.
