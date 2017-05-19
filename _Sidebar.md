@@ -4,7 +4,7 @@
 ### [Query Available Resources](Query-Available-Resources)
 * [Category](Query-Available-Resources#get-available-category-resources)
 * [Product Category](Query-Available-Resources#get-available-product-category-resources)
-* [Uploaded Custom Files](Resources-List#uploaded-customized-files)
+* [Uploaded Customer Data](Query-Available-Resources#uploaded-customized-files)
 ### Import Data
 * [Category Data Upload](Category-Upload)
 * [Product Category Upload](Product-Category-Upload)
