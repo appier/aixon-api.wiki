@@ -2,7 +2,7 @@
 ### [Overview](.)
 ### [The Basics](The-Basics)
 ### [Query Available Resources](Query-Available-Resources)
-* [Category](Resources-List#get-all-category-resources)
+* [Category](Query-Available-Resources#Get-Available-Category-Resources)
 * [Product Category](Resources-List#get-all-product-category-resources)
 * [Uploaded Custom Files](Resources-List#uploaded-customized-files)
 ### Import Data
