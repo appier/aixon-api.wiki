@@ -1,12 +1,18 @@
 You can use a **`HTTP GET`** to query all available resources.
 Available resources include:
 
-* site ID that you can upload category mapping, category product mapping to support data segmentation and product category analysis in your Aixon account, and 
-* customer data you uploaded through Aixon Open API. Each upload data is a resource. 
+* APIs to upload category mapping to support data segmentation.
+
+* APIs to upload product category mapping to product category analysis in your Aixon account, and 
+
+* APIs to upload or patch a customer data file. 
 
 In the next section, you can use 
 
-[Get available category resources (site IDs) to upload category mapping info ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-available-category-resources)
+[Get available category resources to upload category mapping info ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-available-category-resources)
+
+[Get available product category resources to upload product category mapping info ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-available-product-category-resources)
+
 
 ## Get Available Category Resources
 You can use the API to get all available **`category`** resources you can upload category mapping info to. The result is the list of URLs with site IDs, for example **`"URL": "/api_upload/v1/category/demo.com.tw"`**, that you can upload the category mapping table to manage site ID, **`demo.com.tw`**.
