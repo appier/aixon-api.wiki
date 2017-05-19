@@ -1,4 +1,5 @@
 You can use a **`HTTP GET`** to query all available resources.
+Available resources are the category mapping, category product mapping, and customer data you uploaded through Aixon Open API. 
 
 ## Get All Category Resources 
 You can use the API to get all related **`category`** APIs you are allowed to use.
