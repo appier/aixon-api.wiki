@@ -14,5 +14,7 @@ The data you can export from AXION platform:
 * Customer insight data.
 
 In next sections, you can find details about:
-* Get access key to start using Aixon Open APIs.
+* [The basics](https://github.com/appier/aixon-api/wiki/The-Basics)
+    > Learn more about Aixon Open API and how to get access key to start using Aixon Open APIs.
+
 *[Use HTTP Get to get data you uploaded to Aixon platform before.](https://github.com/appier/aixon-api/wiki/Resources-List)
