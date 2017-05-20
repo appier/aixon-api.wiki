@@ -7,7 +7,7 @@
 * [Customer Data](Query-Available-Resources#get-available-apis-to-upload-or-patch-customer-data-file)
 ### [Import Data](Import-Data)
 * [Category Data](Category-Data)
-* [Product Category Upload](Product-Category-Upload)
+* [Product Category](Product-Category)
 * [Customized Data Upload](Customer-Data-Upload)
 ### Export Data
 * [Export Prediction Insight](Export-Prediction-Insight)
