@@ -13,6 +13,9 @@ In the next section, you can use
 
 [Get available product category resources to upload product category mapping info ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-available-product-category-resources)
 
+[Get available API resources to upload or patch customer data ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-uploaded-customer-files)
+
+
 
 ## Get Available Category Resources
 You can use the API to get all available **`category`** resources you can upload category mapping info to. The result is the list of URLs with site IDs, for example **`"URL": "/api_upload/v1/category/demo.com.tw"`**, that you can upload the category mapping table to manage site ID, **`demo.com.tw`**.
