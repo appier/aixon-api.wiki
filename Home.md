@@ -21,4 +21,4 @@ In next sections, you can find details about:
     > Learn more about Aixon Open API and how to get access key to start using Aixon Open APIs.
 
 * [Query available resources](https://github.com/appier/aixon-api/wiki/Query-Available-Resources)
-    > Use HTTP Get to get the available resources for you to upload category, product category mapping and query customer data (Resource List) you uploaded to Aixon platform. 
+    > Use HTTP Get to get the available resources for you to upload category, product category mapping and customer data to Aixon platform. 
