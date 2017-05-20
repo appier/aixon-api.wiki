@@ -13,7 +13,7 @@ In the next section, you can use
 
 * [Get available product category resources to upload product category mapping info ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-available-product-category-resources)
 
-* [Get available API resources to upload or patch customer data ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-uploaded-customer-files)
+* [Get available API resources to upload or patch customer data ](https://github.com/appier/aixon-api/wiki/Query-Available-Resources#get-available-apis-to-upload-or-patch-customer-data-file)
 
 
 
