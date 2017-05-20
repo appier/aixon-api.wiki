@@ -1,4 +1,4 @@
-* [The Format of the Customized Data Upload](#the-format-of-the-customized-data-upload)
+* [Customer Data Format](#customer-data-format)
 * [Example](#example)
 * [Create a New API Upload Data](#create-a-new-api-upload-data)
 * [Update an Existing Data](#update-an-existing-data)
@@ -7,9 +7,9 @@
 
 ***
 
-# The format of the Customized Data Upload
+# Customer Data Format
 
-The Customized Data Upload API allows you to upload CSV file or JSON data containing CRM data to your account. Please read the following instructions to help you use this API.
+The Customer Data Upload API allows you to upload CSV file or JSON data containing your customer information to your Aixon account. Please read the following instructions to help you use this API.
 
 ## About customuid
 * `customuid` is mandatory and must be placed in the first column of the CSV file. This is your member or customer’s unique identifier. Please do not use personally identifiable information, such as social security number or phone number.
