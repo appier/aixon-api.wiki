@@ -8,6 +8,6 @@
 ### Import Data
 * [Category Data Upload](Category-Upload)
 * [Product Category Upload](Product-Category-Upload)
-* [Customized Data Upload](Customized-Data-Upload)
+* [Customized Data Upload](Customer-Data-Upload)
 ### Export Data
 * [Export Prediction Insight](Export-Prediction-Insight)
