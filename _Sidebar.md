@@ -9,5 +9,4 @@
 * [Category Data](Category-Data)
 * [Product Category](Product-Category)
 * [Customer Data](Customer-Data)
-### Export Data
-* [Export Prediction Insight](Export-Prediction-Insight)
+### [Export Prediction Insight](Export-Prediction-Insight)
