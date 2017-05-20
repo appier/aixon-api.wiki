@@ -99,8 +99,8 @@ Example:
 > }
 > ```
 
-## Get Uploaded Customer Files 
-You can use the API to get all uploaded **`csv-upload`** APIs in your Aixon account.
+## Get Available APIs to Upload or Patch Customer Data File 
+You can use the API to get all **`csv-upload`** APIs to upload or patch customer data files into Appier Aixon Platform.
 
 ### API Information
 
