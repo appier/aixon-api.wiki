@@ -24,7 +24,7 @@ You can use the API to get all available **`category`** resources you can upload
 
 Name | Value
 --- | ---
-**HTTP Method** | PUT 
+**HTTP Method** | GET 
 **URL** | http://${AIXON-API-HOST}/api_upload/v1/category
 
 Example:
@@ -66,7 +66,7 @@ You can use the API to get all available **`product-category`** resources you ca
 
 Name | Value
 --- | ---
-**HTTP Method** | PUT 
+**HTTP Method** | GET 
 **URL** | http://${AIXON-API-HOST}/api_upload/v1/product-category
 
 Example:
@@ -106,7 +106,7 @@ You can use the API to get all **`csv-upload`** APIs to upload or patch customer
 
 Name | Value
 --- | ---
-**HTTP Method** | PUT 
+**HTTP Method** | GET 
 **URL** | http://${AIXON-API-HOST}/api_upload/v1/cvs-upload
 
 Example:
