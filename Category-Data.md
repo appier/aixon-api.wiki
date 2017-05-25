@@ -10,7 +10,7 @@ Update resourceId's category hierarchy.
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URL** | http://${AIXON-API-HOST}/api_upload/v1/category/{resourceId}
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/category/{resourceId}
 
 ### Description
 
