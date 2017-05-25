@@ -8,7 +8,7 @@ Update resourceId's product and category relationship.
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URL** | http://${AIXON-API-HOST}/api_upload/v1//product-category/{resourceId}
+**URL** | https://${AIXON-API-HOST}/api_upload/v1//product-category/{resourceId}
 
 ### Description
 
