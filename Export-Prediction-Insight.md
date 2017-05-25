@@ -8,7 +8,7 @@ You can download the prediction insight results from the API. Prediction insight
 Name | Value
 --- | ---
 **HTTP Method** | GET 
-**URL** | http://${AIXON-API-HOST}/api_download/v1/output/{resourceId}
+**URL** | https://${AIXON-API-HOST}/api_download/v1/output/{resourceId}
 
 ### How to Export Prediction Insight 
 You can export prediction insight from the following brain prediction results in Aixon if the brain source data includes customer data with customuid:
