@@ -64,7 +64,7 @@ c003,YYYYYYYY-YYYY-YYYY-YYYY-888888888888,,tainan,0,25,0,0
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URL** | http://${api-url}/api_upload/v1/csv-upload
+**URL** | https://${api-url}/api_upload/v1/csv-upload
 
 ### Description
 Create a new data node and upload its data at the same time.
@@ -76,7 +76,7 @@ Create a new data node and upload its data at the same time.
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URL** | http://${api-url}/api_upload/v1/csv-upload/{resourceId}
+**URL** | https://${api-url}/api_upload/v1/csv-upload/{resourceId}
 
 ### Description
 You can use PUT /csv-upload/{resourceId} to overwrite an existing data. {resourceId} here is the resourceId you got before when creating a new API Upload data.
@@ -89,7 +89,7 @@ You can use PUT /csv-upload/{resourceId} to overwrite an existing data. {resourc
 Name | Value
 --- | ---
 **HTTP Method** | PATCH
-**URL** | http://${api-url}/api_upload/v1/csv-upload/{resourceId} 
+**URL** | https://${api-url}/api_upload/v1/csv-upload/{resourceId} 
 
 ### Description
 You can use PATCH /csv-upload/{resourceId} to manage incremental data update. resourceId here is the resource_ID you got before when creating a new API Upload data.
