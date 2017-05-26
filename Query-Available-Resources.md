@@ -107,7 +107,7 @@ You can use the API to get all **`csv-upload`** APIs to upload or patch customer
 Name | Value
 --- | ---
 **HTTP Method** | GET 
-**URL** | https://${AIXON-API-HOST}/api_upload/v1/cvs-upload
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/csv-upload
 
 Example:
 > Request
