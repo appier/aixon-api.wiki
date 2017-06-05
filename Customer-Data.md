@@ -19,7 +19,8 @@ The Customer Data Upload API allows you to upload CSV file or JSON data containi
 * Please provide one or more of the following information: `idfa`, `email`, `emailsha256` and `googleuid`. The information will help Appier AIXON platform to link the CRM data with online data and unlock more features and insights from the prediction templates.
 
 ## Other custom fields
-You can also include more columns containing other CRM fields. Please include prefix to indicate the column type.
+* You can also include more columns containing other CRM fields. Please include prefix to indicate the column type.
+* Field name should only contain lower-cased English characters, numbers, and underline "_".
 
 ### Text fields
 
