@@ -25,8 +25,7 @@ c003,category_name_root_category_3,
 c004,category_name_root_category_4,
 c011,category_name_level_2_category_one,c001
 c012,category_name_level_2_category_one,c001
-c031,the_category_has_two_parents,c001
-c031,the_category_has_two_parents,c002
+c031,the_category_has_two_parents,"c001,c002"
 ```
 
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `category_id` must be unique. 
