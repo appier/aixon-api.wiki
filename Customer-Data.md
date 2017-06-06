@@ -64,11 +64,12 @@ c003,YYYYYYYY-YYYY-YYYY-YYYY-888888888888,,tainan,0,25,0,0
 
 Name | Value
 --- | ---
-**HTTP Method** | PUT 
+**HTTP Method** | PUT
+**HTTP Headers** | X-Node-Description
 **URL** | https://${api-url}/api_upload/v1/csv-upload
 
 ### Description
-Create a new data node and upload its data at the same time.
+Create a new data node and upload its data at the same time. Please put the node description in HTTP Header: `X-Node-Description`
 
 # Update an Existing Data
 ## Overwrite an Existing Data
