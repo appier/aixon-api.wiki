@@ -7,7 +7,7 @@ For Customer Data, you could:
 * [Create Customer Data Resource](#create-customer-data-resource)
 * [Update Customer Data Resource](#update-customer-data-resource)
 
-[[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Both Create and Update API will allow 32mb request body, so please make separate requests if all customer data size is over 32mb.
+> [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Both Create and Update API will allow 32mb request body, so please make separate requests if all customer data size is over 32mb.
 ***
 
 # Customer Data Format
