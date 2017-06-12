@@ -1,4 +1,4 @@
-## Get Available Category Resources
+## Query All Site Category Resources
 You can use the API to get all available **`category`** resources you can upload category mapping info to. The result is the list of URLs with site IDs, for example **`"URL": "/api_upload/v1/category/demo.com.tw"`**, that you can upload the category mapping table to manage site ID, **`demo.com.tw`**.
 
 ### API Information
@@ -38,14 +38,16 @@ Example:
 > }
 > ```
 
+
 ***
 
+
+## Update Site Category Resource
 Before you start to update category mapping data, you should have the **`resourceId`** (the siteid provided to you from Appier Technical Support team when you start to implement tracking tag in your website). If you don’t know the **`resourceId`**, please contact your account manager. 
 
 Aixon platform supports up to 3 levels of category hierarchy. The category mapping information contains unique category ID, category name and its parent category. Once the information imported to Aixon, You can start to use the categories to segment your website data. 
 
-## Update Category Hierarchy
-Update resourceId's category hierarchy.
+This API will update resourceId's category hierarchy.
 
 ### API Information
 
@@ -56,18 +58,23 @@ Name | Value
 
 ### Description
 
-You can use **`PUT /category/{resourceId}`** to update the category mapping. AIXON API supports CSV file upload or using JSON data to update category mapping, The following columns and orders are mandatory: `category_id`, `category_name`, `parent_id`.
-Here below is a category mapping CSV file example:
+You can use **`PUT /category/{resourceId}`** to update the category mapping. AIXON API supports JSON format http request to update site category mapping, The following columns and orders are mandatory: `category_id`, `category_name`, `parent_id`.
 
-```csv
-category_id,category_name,parent_id
-c001,category_name_root_category_1,
-c002,category_name_root_category_2,
-c003,category_name_root_category_3,
-c004,category_name_root_category_4,
-c011,category_name_level_2_category_one,c001
-c012,category_name_level_2_category_one,c001
-c031,the_category_has_two_parents,"c001,c002"
+Here below is a site category mapping JSON format example:
+
+```
+{
+	"header": ["category_id", "category_name", "parent_id"],
+	"data": [
+		["c0010", "category_name_root_category_10", ""],
+		["c0020", "category_name_root_category_20", ""],
+		["c0030", "category_name_root_category_30", ""],
+		["c0040", "category_name_root_category_40", ""],
+		["c0110", "category_name_level_20_category_one", "c0010"],
+		["c0120", "category_name_level_20_category_one", "c0010"],
+		["c0310", "the_310_category_has_two_parents", "c0010, c0020"]
+	]
+}
 ```
 
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `category_id` must be unique. 
