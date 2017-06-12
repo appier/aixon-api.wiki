@@ -1,4 +1,5 @@
-You can download the prediction insight results from the API. Prediction insight is per user base -you will get a list of insights broken down by user (customuid). 
+# Query Customer Insight Resource
+You can download the prediction insight results from the API, in order to enrich your CRM customer data. Prediction insight is per user base - you will get a list of insights broken down by user (customuid). 
 
 * [API Information](#api-information)
 * [How to Export Prediction Insight](#how-to-export-prediction-insight)
@@ -8,10 +9,20 @@ You can download the prediction insight results from the API. Prediction insight
 Name | Value
 --- | ---
 **HTTP Method** | GET 
-**URL** | https://${AIXON-API-HOST}/api_download/v1/output/{resourceId}
+**URL** | https://${AIXON-API-HOST}/api_download/v1/output/${resourceId}
+
+Example:
+> Request
+> ```bash
+> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/output/${resourceId}" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "Content-Type: application/json; charset=utf-8"
+> ```
+
+You will get the API response then process and import into your CRM customer records.
 
 ### How to Export Prediction Insight 
-You can export prediction insight from the following brain prediction results in Aixon if the brain source data includes customer data with customuid:
+You can export prediction insight from the following brain prediction results in AIXON if the brain source data includes customer data with customuid, which means the prediction data sources include the customer data you imported from CRM system:
 * Predict Conversions
 * Predict Churn
 * Analyze and Segment Users
