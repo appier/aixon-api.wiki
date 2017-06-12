@@ -3,6 +3,7 @@ The AIXON Open API is a HTTP-based API that you can use to query available endpo
 ### API Endpoint
 In the following document, please replace the `${AIXON-API-HOST}` as your AIXON endpoint domain.
 
+***
 ### API Authentication
 Before you start to use all API requests listed in this document, you must have an `x-api-key` on hand. You must include the `x-api-key` in HTTP header in any API request. 
 
@@ -18,8 +19,10 @@ x-api-key: ${ExampleApiKey}
 Content-Type: application/json
 ```
 
+***
 ### HTTP Request Body Encoding
 Please must use `UTF-8` as encoding. The `UTF-8 with BOM` encoding is NOT supported. Please use `UTF-8 without BOM` as request body format.
 
+***
 ### HTTP Request Size
 Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
