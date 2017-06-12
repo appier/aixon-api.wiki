@@ -43,11 +43,11 @@ Example:
 
 
 ## Update Site Category Resource
+This API will update site category hierarchy of a **`resourceId`**. The **`resourceId`** refers to a tracking website.
+
 Before you start to update category mapping data, you should have the **`resourceId`** (the siteid provided to you from Appier Technical Support team when you start to implement tracking tag in your website). If you don’t know the **`resourceId`**, please contact your account manager. 
 
 Aixon platform supports up to 3 levels of category hierarchy. The category mapping information contains unique category ID, category name and its parent category. Once the information imported to Aixon, You can start to use the categories to segment your website data. 
-
-This API will update resourceId's category hierarchy.
 
 ### API Information
 
