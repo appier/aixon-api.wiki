@@ -6,7 +6,7 @@ You can download the prediction insight results from the API, in order to enrich
 * [How to Export Prediction Insight](#how-to-export-prediction-insight)
 
 ### Prediction Insight
-Prediction insight be updated on weekly basis. 
+Prediction insight will be updated on weekly basis. 
 Prediction Insights include:
 * customuid: Mapping to your `customeruid` from customer data imported to AIXON
 * general topics: Customer interested topics, strings separated by comma (,)
