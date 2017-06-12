@@ -11,6 +11,5 @@ You can upload your customer data through API to AXION platform, to utilize AXIO
 You can retrieve your prediction result data through API to your CRM system, to enrich your customer data.
 
 
-
 > [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]]  If you face any issue or challenge, please contact the account manager to provide support. 
 
