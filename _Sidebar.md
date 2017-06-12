@@ -1,6 +1,21 @@
 # AXION API Document
 ### [Overview](.)
 ### [Basics](Basics)
+### [Site Category](Site-Category)
+* [Query](Site-Category#get-all-site-category-resources)
+* [Update](Site-Category#put-site-category-resource)
+### [Product Category](Product-Category)
+* [Query](Product-Category#get-all-product-category-resources)
+* [Update](Product-Category#put-product-category-resource)
+### [Customer Data](Customer-Data)
+* [Query](Customer-Data#get-all-customer-data-resources)
+* [Create](Customer-Data#put-customer-data-resource)
+* [Update](Customer-Data#patch-customer-data-resource)
+### [Customer Insight](Customer-Insight)
+* [Query](Customer-Insight#get-customer-insight-resource)
+
+***
+
 ### [Query Available Resources](Query-Available-Resources)
 * [Category](Query-Available-Resources#get-available-category-resources)
 * [Product Category](Query-Available-Resources#get-available-product-category-resources)
