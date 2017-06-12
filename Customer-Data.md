@@ -7,7 +7,7 @@ For Customer Data, you could:
 * [Create Customer Data Resource](#create-customer-data-resource)
 * [Update Customer Data Resource](#update-customer-data-resource)
 
-Both Create and Update API will allow 32mb request body, so please make separate requests if all customer data size is over 32mb.
+[[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Both Create and Update API will allow 32mb request body, so please make separate requests if all customer data size is over 32mb.
 ***
 
 # Customer Data Format
@@ -128,6 +128,7 @@ Example:
 ***
 # Create Customer Data Resource
 This API will create a customer data cell in AIXON. 
+[[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
 
 ### API Information
 
@@ -171,7 +172,8 @@ Create a new data node and upload its data at the same time. Please put the node
 
 ***
 # Update Customer Data Resource
-This API will be used for update existing customer record and append new customer record for the existing customer data cell in AIXON. This API will be used as incremental update purpose. Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
+This API will be used for update existing customer record and append new customer record for the existing customer data cell in AIXON. This API will be used as incremental update purpose. 
+[[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
 
 ### API Information
 
