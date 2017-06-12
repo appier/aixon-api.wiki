@@ -1,29 +1,30 @@
+To understand Customer Data format for customer data API, please read:
 * [Customer Data Format](#customer-data-format)
-* [Example](#example)
-* [Create a New API Upload Data](#create-a-new-api-upload-data)
-* [Update an Existing Data](#update-an-existing-data)
-    * [Overwrite an Existing Data](#overwrite-an-existing-data)
-    * [Incremental Update](#incremental-update)
+* [Customer Data Example](#customer-data-example)
+
+For Customer Data, you could:
+* [Query All Customer Data Resources](#query-all-customer-data-resources)
+* [Create Customer Data Resource](#create-customer-data-resource)
+* [Update Customer Data Resource](#update-customer-data-resource)
 
 ***
 
-# Customer Data Format
+## Customer Data Format
 
 The Customer Data Upload API allows you to upload CSV file or JSON data containing your customer information to your Aixon account. Please read the following instructions to help you use this API.
 
-## About customuid
+### About customuid
 * `customuid` is mandatory and must be placed in the first column of the CSV file. This is your member or customer’s unique identifier. Please do not use personally identifiable information, such as social security number or phone number.
 * `customuid` must be unique.
 
-## About other id types
+### About other id types
 * Please provide one or more of the following information: `idfa`, `email`, `emailsha256` and `googleuid`. The information will help Appier AIXON platform to link the CRM data with online data and unlock more features and insights from the prediction templates.
 
-## Other custom fields
+### Other custom fields
 * You can also include more columns containing other CRM fields. Please include prefix to indicate the column type.
 * Field name should only contain lower-cased English characters, numbers, and underline "_".
 
 ### Text fields
-
 Prefix **`txt_`** indicates this field is a text entry, for example, gender, city, or age group. When you add an API uploaded data into AIXON's brain prediction template, you can use those column type with prefix **`txt_`** to further segment the data. For example, you can use `txt_gender` and value = `Female` to select only female customers in this CRM data set to run prediction. 
 
 ### Numeric fields
@@ -50,14 +51,35 @@ You can upload the customized data file with those prefixes, for example: `goal_
 #### The purposes of goals
 Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
 
-## Example
-```csv
-customuid,idfa,emailsha256,txt_area,num_click_num,num_pageview,goal_loyal_food,goal_loyal_toy
-c001,XXXXXXXX-XXXX-XXXX-XXXX-777777777777,xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,taipei,1,10,0,1
-c002,,yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy,tainan,3,25,,1
-c003,YYYYYYYY-YYYY-YYYY-YYYY-888888888888,,tainan,0,25,0,0
+### Customer Data Example
+JSON format
+```
+{
+	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
+	"data": [
+		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1 test1", 1, 0],
+		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2 test2", 0, 1],
+		["customuid3", "2aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "490953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test3 test3", 1, 1],
+		["customuid4", "872262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test4 test4", 0, 1],
+		["customuid5", "c2677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test5 test5", 1, 0]
+	]
+}
 ```
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, `emailsha256` and `googleuid` are allowed multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1,email2"`
+
+***
+## Query All Customer Data Resources
+
+***
+## Create Customer Data Resource
+
+***
+## Update Customer Data Resource
+
+
+***
+***
+***
 
 # Create a New API Upload Data
 ### API Information
