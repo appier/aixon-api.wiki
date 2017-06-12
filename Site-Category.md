@@ -58,9 +58,9 @@ Name | Value
 
 ### Description
 
-You can use **`PUT /category/{resourceId}`** to update the category mapping. AIXON API supports JSON format http request to update site category mapping, The following columns and orders are mandatory: `category_id`, `category_name`, `parent_id`.
+You can use **`PUT /category/{resourceId}`** to update the category mapping. AIXON API supports JSON format http request body to update site category mapping, The following columns and orders are mandatory: `category_id`, `category_name`, `parent_id`.
 
-Here below is a site category mapping JSON format example:
+Here below is the example of a site category mapping for http request body in JSON format:
 
 ```
 {
