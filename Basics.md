@@ -17,3 +17,9 @@ Host: ${AIXON-API-HOST}
 x-api-key: ${ExampleApiKey}
 Content-Type: application/json
 ```
+
+### HTTP Request Body Encoding
+Please must use `UTF-8` as encoding. The `UTF-8 with BOM` encoding is NOT supported. Please use `UTF-8 without BOM` as request body format.
+
+### HTTP Request Size
+Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
