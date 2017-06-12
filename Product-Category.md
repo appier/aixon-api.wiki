@@ -58,7 +58,7 @@ Before you start to update product and category mapping, you should have the **`
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URL** | https://${AIXON-API-HOST}/api_upload/v1/product-category/{resourceId}
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/product-category/${resourceId}
 
 Example:
 > Request
