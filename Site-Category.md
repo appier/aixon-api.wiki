@@ -4,7 +4,7 @@ For Site Category data, you could:
 
 ***
 
-## Query All Site Category Resources
+# Query All Site Category Resources
 You can use the API to get all available **`category`** resources you can upload category mapping info to. The result is the list of URLs with site IDs, for example **`"URL": "/api_upload/v1/category/demo.com.tw"`**, that you can upload the category mapping table to manage site ID, **`demo.com.tw`**.
 
 ### API Information
@@ -48,7 +48,7 @@ Example:
 ***
 
 
-## Update Site Category Resource
+# Update Site Category Resource
 This API will update site category hierarchy of a **`resourceId`**. The **`resourceId`** refers to a tracking website.
 
 Before you start to update category mapping data, you should have the **`resourceId`** (the siteid provided to you from Appier Technical Support team when you start to implement tracking tag in your website). If you don’t know the **`resourceId`**, please contact your account manager. 
