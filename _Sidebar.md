@@ -1,7 +1,6 @@
 # AXION API Document
 ### [Overview](.)
 ### [Basics](Basics)
-***
 ### [Site Category](Site-Category)
 * [Query](Site-Category#query-all-site-category-resources)
 * [Update](Site-Category#update-site-category-resource)
