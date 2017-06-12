@@ -7,7 +7,7 @@ For Customer Data, you could:
 * [Create Customer Data Resource](#create-customer-data-resource)
 * [Update Customer Data Resource](#update-customer-data-resource)
 
-> [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Both Create and Update API will allow 32mb request body, so please make separate requests if all customer data size is over 32mb.
+> [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]]  Both Create and Update API will allow 32mb request body, so please make separate requests if all customer data size is over 32mb.
 ***
 
 # Customer Data Format
@@ -177,6 +177,8 @@ This API will be used for update existing customer record and append new custome
 Once the API received the update request, AIXON will queue the update in scheduler. It may take some time forAIXON completes the update.
 
 > [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
+
+> [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] You could make multiple update customer data requests until all the customer data has been updated or appended.
 
 ### API Information
 
