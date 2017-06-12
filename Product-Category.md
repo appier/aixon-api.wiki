@@ -1,3 +1,9 @@
+For Product Category data, you could:
+* [Query All Product Category Resources](https://github.com/appier/aixon-api/wiki/Product-Category#query-all-product-category-resources)
+* [Update Product Category Resource](https://github.com/appier/aixon-api/wiki/Product-Category#update-product-category-resource)
+
+***
+
 ## Query All Product Category Resources
 You can use the API to get all available **`product-category`** resources you can upload product and category mapping info to. The result is the list of URLs with site IDs, for example **`"URL": "/api_upload/v1/product-category/demo.com.tw"`**, that you can upload the product and category mapping info to that site ID, **`demo.com.tw`**.
 
