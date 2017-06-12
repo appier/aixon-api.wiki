@@ -10,3 +10,6 @@ You can upload your customer data through API to AXION platform, to utilize AXIO
 ### Customer Insight Data
 You can retrieve your prediction result data through API to your CRM system, to enrich your customer data.
 
+***
+If you face any issue or challenge, please contact the account manager to provide support. 
+
