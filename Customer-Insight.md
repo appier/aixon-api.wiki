@@ -1,7 +1,7 @@
 # Query Customer Insight Resource
 You can download the prediction insight results from the API, in order to enrich your CRM customer data. Prediction insight is per user base - you will get a list of insights broken down by user (customuid). 
 
-* [About Prediction Insight](#prediction-insight)
+* [Prediction Insight](#prediction-insight)
 * [API Information](#api-information)
 * [How to Export Prediction Insight](#how-to-export-prediction-insight)
 
