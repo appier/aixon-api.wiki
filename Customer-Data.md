@@ -172,7 +172,10 @@ Create a new data node and upload its data at the same time. Please put the node
 
 ***
 # Update Customer Data Resource
-This API will be used for update existing customer record and append new customer record for the existing customer data cell in AIXON. This API will be used as incremental update purpose. 
+This API will be used for update existing customer record and append new customer record for the existing customer data cell in AIXON. This API will be used for incremental update purpose. 
+
+Once the API received the update request, AIXON will queue the update in scheduler. It may take some time forAIXON completes the update.
+
 > [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
 
 ### API Information
@@ -212,10 +215,7 @@ Example:
 
 ### Description
 You can use PATCH /csv-upload/${resourceId} to manage incremental data update. The `${resourceId}` here is the resource_ID you got before when creating a new customer data cell.
-* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The `${resourceId}` is data cell id. The `${resourceId}` could be retrieved from create customer data API response or customer data cell URL in AIXON.
-> For example, the RESOURCE_ID is `example000data000cell000resource000id` in this case.
-* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] For existing `customeruid` data, this API will update. For new `customeruid` data, this API will append. 
-> For example, the existing `customeruid1` and `customeruid2` will be updated. The `customeruid6`, `customeruid7` and `customeruid8` will be appended into customer data cell.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The `${resourceId}` is data cell id. The `${resourceId}` could be retrieved from create customer data API response or customer data cell URL in AIXON. In this example, the RESOURCE_ID is `example000data000cell000resource000id`.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] For existing `customeruid` data, this API will update the original customer record. For new `customeruid` data, this API will append new customer record into the data cell. For example, the existing `customeruid1` and `customeruid2` will be updated. The `customeruid6`, `customeruid7` and `customeruid8` will be appended into customer data cell.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The column counts, names and orders must be exactly the same with what you uploaded before. If they are different, please use Create a New API Upload Data instead.
-* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The data will be merged to existing data node based on `customuid`
 
