@@ -1,8 +1,19 @@
 # Query Customer Insight Resource
 You can download the prediction insight results from the API, in order to enrich your CRM customer data. Prediction insight is per user base - you will get a list of insights broken down by user (customuid). 
 
+* [About Prediction Insight](#prediction-insight)
 * [API Information](#api-information)
 * [How to Export Prediction Insight](#how-to-export-prediction-insight)
+
+### Prediction Insight
+Prediction insight be updated on weekly basis. 
+Prediction Insights include:
+* customuid: Mapping to your `customeruid` from customer data imported to AIXON
+* general topics: Customer interested topics, strings separated by comma (,)
+* use PC in last 7 days: Value as 0 or 1
+* use Mobile in last 7 days: Value as (0 or 1
+* event in last 7 days: Events are the tracking tags installed in client's network. Knowing the customer trigger which event in last 7 days. Column name format as {Event} in {site ID} in last 7 days. Value as (0 or 1) 
+
 
 ### API Information
 
