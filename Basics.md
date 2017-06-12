@@ -14,6 +14,6 @@ For example, the HTTP request headers are as below:
 ```
 GET /api_upload/v1/csv-upload
 Host: ${AIXON-API-HOST}
-x-api-key: ThisIsAnExampleApiKeyPleaseReplace
+x-api-key: ${ExampleApiKey}
 Content-Type: application/json
 ```
