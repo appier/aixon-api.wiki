@@ -1,6 +1,6 @@
 For Site Category data, you could:
-* [Query All Site Category Resources](https://github.com/appier/aixon-api/wiki/Site-Category#query-all-site-category-resources)
-* [Update Site Category Resource](https://github.com/appier/aixon-api/wiki/Site-Category#update-site-category-resource)
+* [Query All Site Category Resources](#query-all-site-category-resources)
+* [Update Site Category Resource](#update-site-category-resource)
 
 ***
 
