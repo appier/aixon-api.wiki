@@ -57,11 +57,11 @@ JSON format
 {
 	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
 	"data": [
-		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1 test1", 1, 0],
-		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2 test2", 0, 1],
-		["customuid3", "2aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "490953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test3 test3", 1, 1],
-		["customuid4", "872262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test4 test4", 0, 1],
-		["customuid5", "c2677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test5 test5", 1, 0]
+		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D24C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1", 1, 0],
+		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2", 0, 1],
+		["customuid3", "2aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "49X953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test3", 1, 1],
+		["customuid4", "872262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test4", 0, 1],
+		["customuid5", "c2677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "0X5XX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test5", 1, 0]
 	]
 }
 ```
@@ -69,9 +69,102 @@ JSON format
 
 ***
 ## Query All Customer Data Resources
+You can use the API to get all available data cells and api to update customer data files into Appier Aixon Platform. The data cells id the **`resourceId`** of the data cell.
+
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | GET 
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/csv-upload
+
+Example:
+> Request
+> ```bash
+> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/csv-upload" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "Content-Type: application/json; charset=utf-8"
+> ```
+> Response
+> ```javascript
+> {
+>   "message": [
+>     {
+>       "DESCRIPTION": "GET all csv-upload resources", 
+>       "SUPPORT_METHODS": [
+>         "GET"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload"
+>     }, 
+>     {
+>       "DESCRIPTION": "Create a new CSV Upload node", 
+>       "SUPPORT_METHODS": [
+>         "PUT"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload"
+>     }, 
+>     {
+>       "DESCRIPTION": "Upload csv data data_id_1: test_data_one", 
+>       "SUPPORT_METHODS": [
+>         "PUT", 
+>         "PATCH"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload/data_id_1"
+>     }, 
+>     {
+>       "DESCRIPTION": "Upload csv data data_id_2: test_data_two", 
+>       "SUPPORT_METHODS": [
+>         "PUT", 
+>         "PATCH"
+>       ], 
+>       "URL": "/api_upload/v1/csv-upload/data_id_2"
+>     }
+>   ], 
+>   "status": "success"
+> }
+```
 
 ***
 ## Create Customer Data Resource
+### API Information
+
+Name | Value
+--- | ---
+**HTTP Method** | PUT
+**HTTP Headers** | X-Node-Description
+**URL** | https://${api-url}/api_upload/v1/csv-upload
+
+Example:
+> Request
+> ```bash
+> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/csv-upload" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "Content-Type: application/json; charset=utf-8" \
+>      -H 'x-node-description: This new node name' \
+>      -d '{
+>	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
+>	"data": [
+>		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1 test1", 1, 0],
+>		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2 test2", 0, 1],
+>		["customuid3", "2aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "490953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test3 test3", 1, 1],
+>		["customuid4", "872262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test4 test4", 0, 1],
+>		["customuid5", "c2677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test5 test5", 1, 0]
+>	      ]
+>       }'
+> ```
+> Response
+> ```javascript
+> {
+>  "message": {
+>    "RESOURCE_ID": "example000data000cell000resource000id",
+>    "STATUS": "CREATED"
+>  },
+>  "status": "success"
+> }
+> ```
+
+### Description
+Create a new data node and upload its data at the same time. Please put the node description in HTTP Header: `x-node-description`
 
 ***
 ## Update Customer Data Resource
