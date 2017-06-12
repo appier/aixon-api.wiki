@@ -60,12 +60,12 @@ Aixon platform supports up to 3 levels of category hierarchy. The category mappi
 Name | Value
 --- | ---
 **HTTP Method** | PUT 
-**URL** | https://${AIXON-API-HOST}/api_upload/v1/category/{resourceId}
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/category/${resourceId}
 
 Example:
 > Request
 > ```bash
-> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/category/example.com" \
+> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/category/demo.com.tw" \
 >      -H "x-api-key: ${api-key}" \
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -d '{
@@ -85,7 +85,7 @@ Example:
 > ```javascript
 > {
 >  "message": {
->    "RESOURCE_ID": "example.com",
+>    "RESOURCE_ID": "demo.com.tw",
 >    "STATUS": "RECEIVED"
 >  },
 >  "status": "success"
