@@ -1,4 +1,4 @@
-To understand Customer Data format for customer data API, please read:
+Customer data is your customer records which may come from your CRM system. To understand Customer Data format for customer data API, please read:
 * [Customer Data Format](#customer-data-format)
 * [Customer Data Example](#customer-data-example)
 
@@ -7,9 +7,10 @@ For Customer Data, you could:
 * [Create Customer Data Resource](#create-customer-data-resource)
 * [Update Customer Data Resource](#update-customer-data-resource)
 
+Both Create and Update API will allow 32mb request body, so please make separate requests if all customer data size is over 32mb.
 ***
 
-## Customer Data Format
+# Customer Data Format
 
 The Customer Data Upload API allows you to upload CSV file or JSON data containing your customer information to your Aixon account. Please read the following instructions to help you use this API.
 
@@ -51,7 +52,7 @@ You can upload the customized data file with those prefixes, for example: `goal_
 #### The purposes of goals
 Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
 
-### Customer Data Example
+# Customer Data Example
 JSON format
 ```
 {
@@ -68,7 +69,7 @@ JSON format
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, `emailsha256` and `googleuid` are allowed multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1,email2"`
 
 ***
-## Query All Customer Data Resources
+# Query All Customer Data Resources
 You can use the API to get all available data cells and api to update customer data files into Appier Aixon Platform. The data cells id the **`resourceId`** of the data cell.
 
 ### API Information
@@ -122,16 +123,18 @@ Example:
 >   ], 
 >   "status": "success"
 > }
-```
+> ```
 
 ***
-## Create Customer Data Resource
+# Create Customer Data Resource
+This API will create a customer data cell in AIXON. 
+
 ### API Information
 
 Name | Value
 --- | ---
 **HTTP Method** | PUT
-**HTTP Headers** | X-Node-Description
+**HTTP Header** | x-node-description
 **URL** | https://${api-url}/api_upload/v1/csv-upload
 
 Example:
@@ -167,40 +170,9 @@ Example:
 Create a new data node and upload its data at the same time. Please put the node description in HTTP Header: `x-node-description`
 
 ***
-## Update Customer Data Resource
+# Update Customer Data Resource
+This API will be used for update existing customer record and append new customer record for the existing customer data cell in AIXON. This API will be used as incremental update purpose. Each api request allows 32mb request body, so please make separate requests if all customer data size is over 32mb.
 
-
-***
-***
-***
-
-# Create a New API Upload Data
-### API Information
-
-Name | Value
---- | ---
-**HTTP Method** | PUT
-**HTTP Headers** | X-Node-Description
-**URL** | https://${api-url}/api_upload/v1/csv-upload
-
-### Description
-Create a new data node and upload its data at the same time. Please put the node description in HTTP Header: `X-Node-Description`
-
-# Update an Existing Data
-## Overwrite an Existing Data
-### API Information
-
-Name | Value
---- | ---
-**HTTP Method** | PUT 
-**URL** | https://${api-url}/api_upload/v1/csv-upload/{resourceId}
-
-### Description
-You can use PUT /csv-upload/{resourceId} to overwrite an existing data. {resourceId} here is the resourceId you got before when creating a new API Upload data.
-* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The column counts, names and orders must be exactly the same with what you uploaded before. If they are different, please use Create a New API Upload Data instead.
-* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The operation will overwrite the existing data.
-
-## Incremental Update
 ### API Information
 
 Name | Value
@@ -208,7 +180,38 @@ Name | Value
 **HTTP Method** | PATCH
 **URL** | https://${api-url}/api_upload/v1/csv-upload/{resourceId} 
 
+Example:
+> Request
+> ```bash
+> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/csv-upload" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "Content-Type: application/json; charset=utf-8" \
+>      -H 'x-node-description: This new node name' \
+>      -d '{
+>	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
+>	"data": [
+>		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1 test1", 1, 0],
+>		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2 test2", 0, 1],
+>		["customuid6", "6aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "690953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test6 test6", 1, 1],
+>		["customuid7", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test7 test7", 0, 1],
+>		["customuid8", "82677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "8X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test8 test8", 1, 0]
+>	      ]
+>       }'
+> ```
+> Response
+> ```javascript
+> {
+>  "message": {
+>    "RESOURCE_ID": "example000data000cell000resource000id",
+>    "STATUS": "RECEIVED"
+>  },
+>  "status": "success"
+> }
+> ```
+
 ### Description
 You can use PATCH /csv-upload/{resourceId} to manage incremental data update. resourceId here is the resource_ID you got before when creating a new API Upload data.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] For existing `customeruid` data, this API will update. For new `customeruid` data, this API will append.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The column counts, names and orders must be exactly the same with what you uploaded before. If they are different, please use Create a New API Upload Data instead.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The data will be merged to existing data node based on `customuid`
+
