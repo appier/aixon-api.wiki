@@ -1,4 +1,7 @@
-The AIXON Open API is a HTTP-based API that you can use to query available endpoints, create and update your data.
+The AIXON Open API is a HTTP-based API that you can use to query available endpoints, create or update your data.
+
+### API Endpoint
+In the following document, please replace the `${AIXON-API-HOST}` as your AIXON endpoint domain.
 
 ### API Authentication
 Before you start to use all API requests listed in this document, you must have an `x-api-key` on hand. You must include the `x-api-key` in HTTP header in any API request. 
@@ -14,6 +17,3 @@ Host: ${AIXON-API-HOST}
 x-api-key: ThisIsAnExampleApiKeyPleaseReplace
 Content-Type: application/json
 ```
-
-### API Endpoint
-In the following document, please replace the `${AIXON-API-HOST}` as your AIXON endpoint domain.
