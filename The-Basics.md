@@ -6,11 +6,10 @@ The `x-api-key` is in your user account profile page.
 You can also generate new key in your user account profile page. Once you choose to generate new key, the old key will expire automatically and you need to start using the new key in all your API calls to Aixon. 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/get_api_key.png|alt=octocat]]
 
-The sample HTTP request header is as below:
+For example, the HTTP request header is as below:
 ```
-curl -X GET \
-  https://aixon.appier.com/api_upload/v1/csv-upload \
-  -H 'cache-control: no-cache' \
-  -H 'content-type: application/json' \
-  -H 'x-api-key: THIS1IS2AN3EXAMPLE4API5KEY6'
+x-api-key: ThisIsAnExampleApiKeyPleaseReplace
+Content-Type: application/json
 ```
+
+In the following document, please replace the `${AIXON-API-HOST}` as your AIXON endpoint domain.
