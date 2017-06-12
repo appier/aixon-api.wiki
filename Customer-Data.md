@@ -1,4 +1,4 @@
-Customer data is your customer records which may come from your CRM system. To understand Customer Data format for customer data API, please read:
+Customer data is your customer records which may come from your CRM system. Before making API request to create or update customer data, you need to understand customer data format:
 * [Customer Data Format](#customer-data-format)
 * [Customer Data Example](#customer-data-example)
 
