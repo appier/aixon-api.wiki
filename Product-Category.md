@@ -4,7 +4,7 @@ For Product Category data, you could:
 
 ***
 
-## Query All Product Category Resources
+# Query All Product Category Resources
 You can use the API to get all available **`product-category`** resources you can upload product and category mapping info to. The result is the list of URLs with site IDs, for example **`"URL": "/api_upload/v1/product-category/demo.com.tw"`**, that you can upload the product and category mapping info to that site ID, **`demo.com.tw`**.
 
 ### API Information
@@ -48,7 +48,7 @@ Example:
 ***
 
 
-## Update Product Category Resource
+# Update Product Category Resource
 This API will update product and product category relationship based on **`resourceId`**. The **`resourceId`** refers to a tracking website.
 
 Before you start to update product and category mapping, you should have the **`resourceId`** (the siteid provided to you from Appier Technical Support team when you start to implement tracking tag in your website). If you don’t know the **`resourceId`**, please contact your account manager. 
