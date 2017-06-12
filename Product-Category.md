@@ -1,6 +1,6 @@
 For Product Category data, you could:
-* [Query All Product Category Resources](https://github.com/appier/aixon-api/wiki/Product-Category#query-all-product-category-resources)
-* [Update Product Category Resource](https://github.com/appier/aixon-api/wiki/Product-Category#update-product-category-resource)
+* [Query All Product Category Resources](#query-all-product-category-resources)
+* [Update Product Category Resource](#update-product-category-resource)
 
 ***
 
