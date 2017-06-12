@@ -67,7 +67,7 @@ Example:
 > ```bash
 > curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/category/example.com" \
 >      -H "x-api-key: ${api-key}" \
->      -H "Content-Type: application/json; charset=utf-8"
+>      -H "Content-Type: application/json; charset=utf-8" \
 >      -d '{
 >	"header": ["category_id", "category_name", "parent_id"],
 >	"data": [
