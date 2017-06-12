@@ -63,7 +63,7 @@ Name | Value
 Example:
 > Request
 > ```bash
-> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/product-category/example.com" \
+> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/product-category/demo.com.tw" \
 >      -H "x-api-key: ${api-key}" \
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -d '{
@@ -79,7 +79,7 @@ Example:
 > ```javascript
 > {
 >  "message": {
->    "RESOURCE_ID": "example.com",
+>    "RESOURCE_ID": "demo.com.tw",
 >    "STATUS": "RECEIVED"
 >  },
 >  "status": "success"
