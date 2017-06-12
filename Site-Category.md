@@ -56,6 +56,36 @@ Name | Value
 **HTTP Method** | PUT 
 **URL** | https://${AIXON-API-HOST}/api_upload/v1/category/{resourceId}
 
+Example:
+> Request
+> ```bash
+> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/category/example.com" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "Content-Type: application/json; charset=utf-8"
+>      -d '{
+>	"header": ["category_id", "category_name", "parent_id"],
+>	"data": [
+>		["c0010", "category_name_root_category_10", ""],
+>		["c0020", "category_name_root_category_20", ""],
+>		["c0030", "category_name_root_category_30", ""],
+>		["c0040", "category_name_root_category_40", ""],
+>		["c0110", "category_name_level_20_category_one", "c0010"],
+>		["c0120", "category_name_level_20_category_one", "c0010"],
+>		["c0310", "the_310_category_has_two_parents", "c0010, c0020"]
+>	      ]
+>       }'
+> ```
+> Response
+> ```javascript
+> {
+>  "message": {
+>    "RESOURCE_ID": "example.com",
+>    "STATUS": "RECEIVED"
+>  },
+>  "status": "success"
+> }
+> ```
+
 ### Description
 
 You can use **`PUT /category/{resourceId}`** to update the category mapping. AIXON API supports JSON format http request body to update site category mapping, The following columns and orders are mandatory: `category_id`, `category_name`, `parent_id`.
