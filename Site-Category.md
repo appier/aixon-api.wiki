@@ -21,7 +21,7 @@ You could give each category a user-friendly name.
 ```
 
 ***
-
+## API Methods
 For Site Category data, you could:
 * [Query All Site Category Resources](#query-all-site-category-resources)
 * [Update Site Category Resource](#update-site-category-resource)
