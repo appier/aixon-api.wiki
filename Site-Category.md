@@ -1,3 +1,27 @@
+## Prepare Site Category data
+
+Site Category API is to map category tree structure and category name. You need to prepare `Category ID`, `Category Structure` and `Category Name` data.
+
+#### Category ID is from the type_listpage event:
+```
+var appierRtCategoryIDs = ["ID3C","IDNotebook"]; 
+In this example, "ID3C" and "IDNotebook" are category IDs. 
+```
+
+#### Category Structure needs to be summarized:
+```
+For example, "ID3C" category is the parent of "IDNotebook" category. 
+So "ID3C" as parent and "IDNotebook" as child.
+```
+
+#### Category Name needs to be summarized:
+```
+For example, "ID3C" category name is "3C Electronics" and "IDNotebook" category name is "Notebook category"
+You could give each category a user-friendly name.
+```
+
+***
+
 For Site Category data, you could:
 * [Query All Site Category Resources](#query-all-site-category-resources)
 * [Update Site Category Resource](#update-site-category-resource)
