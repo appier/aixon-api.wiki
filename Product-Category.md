@@ -1,3 +1,21 @@
+## Prepare Product Category data
+Product Category API is to map which product belongs to which category. You need to prepare `Category ID` and `Product ID` data.
+
+#### Category ID is from the type_listpage event:
+```
+var appierRtCategoryIDs = ["ID3C","IDNotebook"]; 
+```
+
+#### Product ID is from the type_product event:
+```
+var appierRtItemId = "productID1"; 
+```
+
+In this example, you could map product "productID1" belongs to category "IDNotebook"
+
+***
+
+## API Methods
 For Product Category data, you could:
 * [Query All Product Category Resources](#query-all-product-category-resources)
 * [Update Product Category Resource](#update-product-category-resource)
