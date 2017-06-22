@@ -2,7 +2,7 @@
 
 Site Category API is to map category tree structure and category name. You need to prepare `Category ID`, `Category Structure` and `Category Name` data.
 
-#### Category ID is from the type_listpage event:
+#### Category ID is from `appierRtCategoryIDs` the type_listpage event:
 ```
 var appierRtCategoryIDs = ["ID3C","IDNotebook"]; 
 In this example, "ID3C" and "IDNotebook" are category IDs. 
