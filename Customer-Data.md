@@ -60,13 +60,14 @@ JSON format
 	"data": [
 		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D24C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1", 1, 0],
 		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2", 0, 1],
-		["customuid3", "2aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "49X953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test3", 1, 1],
-		["customuid4", "872262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test4", 0, 1],
-		["customuid5", "c2677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "0X5XX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test5", 1, 0]
+		["customuid3", , "49X953XE-6FE4-41A1-EA38-A186A06228E9", 0, , 0, 0, 1, 0, "test3", 1, 1],
+		["customuid4", , "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, , 0, 0, 1, 0, "test4", 0, 1],
+		["customuid5", , "0X5XX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, , 1, 0]
 	]
 }
 ```
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, `emailsha256` and `googleuid` are allowed multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1,email2"`
+* If you have any missing values, please keep it empty as shown in the example
 
 ***
 # Query All Customer Data Resources
