@@ -51,12 +51,13 @@ To help prediction template work, please make sure the column name include prefi
 * goal_click
 * goal_pageview
 
-You can upload the customized data file with those prefixes, for example: `goal_loyal_food`, `goal_loyal_toy`
+You can upload the customized data file with those prefixes, for example: `goal_conversion_vip`, `goal_purchase_over_1000_last_quarter`
 
 #### Goal values
-* 1 indicates that the `customuid` entry that meets the goal definition.
-* 0 indicates that the customuid entry does not meet the goal definition.
-* Please leave the entry blank if no record of that `customuid` meets the goal definition or not. 
+* 1 indicates that the `customuid` entry that meets the goal definition, as True.
+* Null indicates that not sure if the `customuid` entry will meet the goal definition in future, required prediction.
+* 0 indicates that the customuid entry does not meet the goal definition, as False.
+* Please leave the entry blank if no record of that `customuid` meets the goal definition or not. It will be regarded as null.
 
 #### The purposes of goals
 Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
@@ -79,7 +80,7 @@ JSON format
 CSV format
 ```
 "customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"
-"customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D24C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1", 1, 0
+"customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D24C3XX6-6FXF-413F-B7D6-70B458A7EIYY", null, null, null, 0, 1, 0, "test1", 1, null
 "customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2", 0, 1
 "customuid3", , "49X953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test3", 1, 1
 "customuid4", , "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test4", 0, 1
