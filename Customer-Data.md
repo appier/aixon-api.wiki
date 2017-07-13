@@ -12,26 +12,35 @@ For Customer Data, you could:
 
 # Customer Data Format
 
-The Customer Data Upload API allows you to upload CSV file or JSON data containing your customer information to your Aixon account. Please read the following instructions to help you use this API.
+The Customer Data Upload API allows you to upload JSON data of your customer information to your Aixon account. For each customer record, there are three types of data: 
+1. identification data
+2. feature data 
+3. goal data. 
 
-### About customuid
+Please read the following instructions to help you use this API.
+
+### Identification data
+#### About customuid
 * `customuid` is mandatory and must be placed in the first column of the CSV file. This is your member or customer’s unique identifier. Please do not use personally identifiable information, such as social security number or phone number.
 * `customuid` must be unique.
 
-### About other id types
+#### About other id types
 * Please provide one or more of the following information: `idfa`, `email`, `emailsha256` and `googleuid`. The information will help Appier AIXON platform to link the CRM data with online data and unlock more features and insights from the prediction templates.
 
-### Other custom fields
+### Feature data
 * You can also include more columns containing other CRM fields. Please include prefix to indicate the column type.
 * Field name should only contain lower-cased English characters, numbers, and underline "_".
 
-### Text fields
+#### Text fields
 Prefix **`txt_`** indicates this field is a text entry, for example, gender, city, or age group. When you add an API uploaded data into AIXON's brain prediction template, you can use those column type with prefix **`txt_`** to further segment the data. For example, you can use `txt_gender` and value = `Female` to select only female customers in this CRM data set to run prediction. 
 
-### Numeric fields
-Prefix **`num_`** indicates this field is a numeric entry, for example, order amounts (`num_order_amount`) or order items (`num_order_items`).
+#### Numeric fields
+Prefix **`num_`** indicates this field is a numeric entry. For example, order amounts (`num_order_amount`) or order items (`num_order_items`) are the column names, then the value could be 1 or 100.
 
-### Goals fields
+#### Multi-value fields
+Prefix **`attr_`** indicates this field is a multi-value entry. For example, a customer will have multiple preferences (`attr_fruit_preference`), then the value will be `"apple, orange, banana"`.
+
+### Goals data
 To help prediction template work, please make sure the column name include prefix **`goal_`** in it. We allow those prefixes currently:
 * goal_conversion
 * goal_no_visit
