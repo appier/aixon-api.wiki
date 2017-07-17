@@ -6,6 +6,7 @@ Site Category API is to map category tree structure and category name. You need 
 ```
 var appierRtCategoryIDs = ["ID3C","IDNotebook"]; 
 In this example, "ID3C" and "IDNotebook" are category IDs. 
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `category_id` must be unique. 
 ```
 
 #### Category Structure needs to be summarized:
