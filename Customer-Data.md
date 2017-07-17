@@ -34,11 +34,12 @@ Please read the following instructions to help you use this API.
 #### Text fields
 Prefix **`txt_`** indicates this field is a text entry, for example, gender, city, or age group. When you add an API uploaded data into AIXON's brain prediction template, you can use those column type with prefix **`txt_`** to further segment the data. For example, you can use `txt_gender` and value = `Female` to select only female customers in this CRM data set to run prediction. 
 
+#### Multi-value fields
+Prefix **`attr_`** indicates this field is both a multi-value entry and a text entry. For example, a customer will have multiple preferences (`attr_fruit_preference`), then the value will be `"apple, orange, banana"`.
+
 #### Numeric fields
 Prefix **`num_`** indicates this field is a numeric entry. For example, order amounts (`num_order_amount`) or order items (`num_order_items`) are the column names, then the value could be 1 or 100.
 
-#### Multi-value fields
-Prefix **`attr_`** indicates this field is a multi-value entry. For example, a customer will have multiple preferences (`attr_fruit_preference`), then the value will be `"apple, orange, banana"`.
 
 ### Goals data
 To help prediction template work, please make sure the column name include prefix **`goal_`** in it. We allow those prefixes currently:
