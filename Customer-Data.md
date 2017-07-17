@@ -37,7 +37,7 @@ Prefix **`txt_`** indicates this field is a text entry, for example, gender, cit
 #### Multi-value fields
 Prefix **`attr_`** indicates this field is both a multi-value entry and a text entry. For example, a customer will have multiple preferences (`attr_fruit_preference`), then the value will be `"apple, orange, banana"`.
 
-Both text fields (**`txt_`**) and multi-value fields (**`attr_`**) can be used to segment data in prediction workflow.
+*** Both text fields (**`txt_`**) and multi-value fields (**`attr_`**) can be used to segment data in prediction workflow.**
 
 #### Numeric fields
 Prefix **`num_`** indicates this field is a numeric entry. For example, order amounts (`num_order_amount`) or order items (`num_order_items`) are the column names, then the value could be 1 or 100.
