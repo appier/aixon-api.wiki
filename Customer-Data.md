@@ -55,12 +55,16 @@ You can upload the customized data file with those prefixes, for example: `goal_
 
 #### Goal values
 * 1 indicates that the `customuid` entry that meets the goal definition, as True.
-* Null indicates that not sure if the `customuid` entry will meet the goal definition in future, required prediction.
+* Blank entry (Null) indicates that no record of the `customuid` entry meets the goal definition or not. 
 * 0 indicates that the customuid entry does not meet the goal definition, as False.
-* Please leave the entry blank if no record of that `customuid` meets the goal definition or not. It will be regarded as null.
+* Please leave the entry blank if no record of that `customuid` meets the goal definition or not. It will be regarded as null. 
+
+#### Prediction with CRM data on Aixon
+Aixon will take `customuid` with goal value 1 and 0 for different prediction model to learn how users might react to a goal, and use the learning to predict `customuid` with goal entry blank (null)'s possible reaction. 
 
 #### The purposes of goals
 Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
+
 
 # Customer Data Example
 JSON format
