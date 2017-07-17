@@ -6,8 +6,8 @@ Site Category API is to map category tree structure and category name. You need 
 ```
 var appierRtCategoryIDs = ["ID3C","IDNotebook"]; 
 In this example, "ID3C" and "IDNotebook" are category IDs. 
-Please note that category ID must be unique.
 ```
+* Please note that category ID must be unique. 
 
 #### Category Structure needs to be summarized:
 ```
