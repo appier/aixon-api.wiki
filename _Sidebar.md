@@ -11,5 +11,6 @@
 * [Query](Customer-Data#query-all-customer-data-resources)
 * [Create](Customer-Data#create-customer-data-resource)
 * [Update](Customer-Data#update-customer-data-resource)
+* [Overwrite](Customer-Data#overwrite-customer-data-resource)
 ### [Customer Insight](Customer-Insight)
 * [Query](Customer-Insight#query-customer-insight-resource)
