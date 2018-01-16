@@ -1,4 +1,4 @@
-The Aixon Open APIs provide clients with access to import and update data to Appier Aixon Platform. If you face any issue or challenge, please contact the account manager to provide support.
+The AIXON Open APIs provide clients with access to import and update data to Appier AIXON Platform. If you face any issue or challenge, please contact the account manager to provide support.
 
 Using those Open APIs, you can query resources, import and export data. The data types are:
 ### [Site Category Data](Site-Category)
@@ -9,7 +9,7 @@ Product Category data is the mapping table to associate product and product cate
 
 ### [Customer Data](Customer-Data)
 Customer Data are from your CRM customer records.
-You can upload your customer data through API to AXION platform, to utilize AXION's prediction capabilities.
+You can upload your customer data through API to AIXON platform, to utilize AIXON's prediction capabilities.
 
 ### [Customer Insight Data](Customer-Insight)
 You can retrieve your prediction result data through API to your CRM system, to enrich your customer data.

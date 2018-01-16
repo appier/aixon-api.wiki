@@ -1,4 +1,4 @@
-# AXION API Document
+# AIXON API Document
 ### [Overview](.)
 ### [Basics](Basics)
 ### [Site Category](Site-Category)

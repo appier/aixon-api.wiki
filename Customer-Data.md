@@ -66,7 +66,7 @@ CRM data could include several types of data:
 
   * Boolean / flag features
 
-    Describe the customers' status using `1`, `0`, or `null`, where `1` represents `true`, `0` represents `false`, and `null` represents unknown value. E.g., `num_flag_vip`, `num_flag_new_customer`, `num_flag_email_subscriber`, etc.
+    Describe the customers' status using `1` or `null`, where `1` represents `true`, and `null` represents `false`. E.g., `num_flag_vip`, `num_flag_new_customer`, `num_flag_email_subscriber`, etc.
 
   * Frequency features
 
@@ -87,20 +87,20 @@ There are 2 types of customer goal data: `binary goal`, e.g., has or has not pur
 * Binary goal
 
   * Supported data types
-    All goal values are either `1`, `0`, or `null`.
+    All goal values are either `1` or `null`.
     * `goal_conversion_xxx` =&gt; whether the customer has conversion events \(any type of conversion events\)
     * `goal_purchase_xxx` =&gt; whether the customer has purchase events
   * These are some examples of how to name a feature in the CRM data:
 
     * Direct goals, e.g.:
-      * goal\_purchase\_premium\_program = 1 to label that particular customer has purchased the premium program
+      * `goal_purchase_premium_program = 1` to label that particular customer has purchased the premium program
     * Product specific goals \(mostly used in cross-selling recommendation scenarios\), e.g.:
-      * goal\_purchase\_product\_abc = 0 to label that particular customer has NOT purchased product abc yet
+      * `goal_purchase_product_abc = null` to label that particular customer has NOT purchased product abc yet
     * Frequency goals, e.g.:
-      * `goal_conversion_visit_10_times_last_year = 0` to label that particular customer visited the site less than 10 times last year
+      * `goal_conversion_visit_10_times_last_year = null` to label that particular customer visited the site less than 10 times last year
     * Monetary goals, e.g.:
 
-      * goal\_purchase\_average\_amount\_1000\_last\_quarter = 1 to label that particular customer's purchases worth more than 1000 dollars on average last quarter
+      * `goal_purchase_average_amount_1000_last_quarter = 1` to label that particular customer's purchases worth more than 1000 dollars on average last quarter
 
       ###### 
 
@@ -120,76 +120,19 @@ There are 2 types of customer goal data: `binary goal`, e.g., has or has not pur
       * `goal_conversion_health_column_timestamp = 1512011538` to label when \(last time\) a customer read the an article from health column
     * Recency goals, e.g.:
       * `goal_purchase_last_month_timestamp = 1512012954` to label when the customer made last purchase in last month
-      
-The Customer Data Upload API allows you to upload JSON data of your customer information to your Aixon account. For each customer record, there are three types of data: 
-1. identification data
-2. feature data 
-3. goal data. 
-
-Please read the following instructions to help you use this API.
-
-### Identification data
-#### About customuid
-* `customuid` is mandatory and must be placed in the first column of the CSV file. This is your member or customer’s unique identifier. Please do not use personally identifiable information, such as social security number or phone number.
-* `customuid` must be unique.
-
-#### About other id types
-* Please provide one or more of the following information: `idfa`, `email`, `emailsha256` and `googleuid`. The information will help Appier AIXON platform to link the CRM data with online data and unlock more features and insights from the prediction templates.
-
-### Feature data
-* You can also include more columns containing other CRM fields. Please include prefix to indicate the column type.
-* Field name should only contain lower-cased English characters, numbers, and underline "_".
-
-#### Text fields
-Prefix **`txt_`** indicates this field is a text entry, for example, gender, city, or age group. When you add an API uploaded data into AIXON's brain prediction template, you can use those column type with prefix **`txt_`** to further segment the data. For example, you can use `txt_gender` and value = `Female` to select only female customers in this CRM data set to run prediction. 
-
-#### Multi-value fields
-Prefix **`attr_`** indicates this field is both a multi-value entry and a text entry. For example, a customer will have multiple preferences (`attr_fruit_preference`), then the value will be `"apple, orange, banana"`.
-
-
-> Both text fields (**`txt_`**) and multi-value fields (**`attr_`**) can be used to segment data in prediction workflow.**
-
-#### Numeric fields
-Prefix **`num_`** indicates this field is a numeric entry. For example, order amounts (`num_order_amount`) or order items (`num_order_items`) are the column names, then the value could be 1 or 100.
-
-
-### Goals data
-To help prediction template work, please make sure the column name include prefix **`goal_`** in it. We allow those prefixes currently:
-* goal_conversion
-* goal_no_visit
-* goal_churn
-* goal_loyal
-* goal_purchase
-* goal_action
-* goal_click
-* goal_pageview
-
-You can upload the customized data file with those prefixes, for example: `goal_conversion_vip`, `goal_purchase_over_1000_last_quarter`
-
-#### Goal values
-* 1 indicates that the `customuid` entry that meets the goal definition, as True.
-* Blank entry (Null) indicates that no record of the `customuid` entry meets the goal definition or not. 
-* 0 indicates that the customuid entry does not meet the goal definition, as False.
-* Please leave the entry blank if no record of that `customuid` meets the goal definition or not. It will be regarded as null. 
-
-#### Prediction with CRM data on Aixon
-Aixon will take `customuid` with goal value 1 and 0 for different prediction model to learn how users might react to a goal, and use the learning to predict `customuid` with goal entry blank (null)'s possible reaction. 
-
-#### The purposes of goals
-Different prediction templates support different types of goals, for example "Predict Conversions" template supports `goal_action`, `goal_conversion`, `goal_loyal` and `goal_purchase`. If your data don't contain one of those goals, it cannot use the prediction template.
-
 
 # Customer Data Example
 JSON format
 ```
 {
-	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "attr_preference", "goal_conversion_abc", "goal_purchase_xyz"],
+	"header": ["customuid", "emailsha256", "idfa", "txt_gender", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 	"data": [
-		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D24C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1", "shoes, accessories", 1, null],
-		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2", "handbags, accessories", null, 1],
-		["customuid3", null, "49X953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test3", "handbags, shoes", 1, 1],
-		["customuid4", null, "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test4", "shoes, accessories, handbags", null, 1],
-		["customuid5", null, "0X5XX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test5", "shoes, accessories", 1, 0]
+		["crm001", "f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "M", "north", 2135, "cooking, writing", 1, 1514254499],
+		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 1234, "reading, biking", , ],
+		["crm003", "x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "490953XE-6FE4-41A1-EA38-A186A06228E9", "F", "central", 8274, "reading, writing", 1, 1534254485],
+		["crm004", "y252f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "M", "north", 9713, "biking, writing", 1, 1521254435],
+		["crm005", "y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "M", "south", 7291, "cooking,writing", , ],
+		["crm006", "z152f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "X48153XE-6FE4-41A1-EA38-A186A06228E9", "F", "central", 2481, "reading, biking", 1, 1519254468]
 	]
 }
 ```
@@ -197,12 +140,13 @@ JSON format
 
 CSV format
 ```
-customuid,emailsha256,idfa,num_a,num_b,num_c,num_d,num_e,num_f,txt_g,attr_preference,goal_conversion_abc,goal_purchase_xyz
-customuid1,2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618,D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY,0,1,0,,,,,"shows, accessories",,
-customuid2,c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c,72XX41DB-FEX1-3446-A019-FEB8F2AFE839,0,1,0,0,1,0,test2,"handbags, accessories",0,1
-customuid3,,490953XE-6FE4-41A1-EA38-A186A06228E9,0,1,0,0,1,0,test3,"handbags, shoes",1,1
-customuid4,,YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA,0,1,0,0,1,0,test4,"shoes, accessories, handbags",,1
-customuid5,,0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74,0,1,0,0,1,0,test5,"shoes, accessories",1,0
+customuid,emailsha256,idfa,txt_gender,txt_region,num_spending,attr_interest,goal_conversion_subscription,goal_conversion_subscription_timestamp
+crm001,f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY,M,north,2135,"cooking,writing",1,1514254499
+crm002,"7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7,a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e",72XX41DB-FEX1-3446-A019-FEB8F2AFE839,F,south,1234,"reading,biking",,
+crm003,x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,490953XE-6FE4-41A1-EA38-A186A06228E9,F,central,8274,"reading,writing",1,1534254485
+crm004,y252f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e,YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA,M,north,9713,"biking,writing",1,1521254435
+crm005,y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74,M,south,7291,"cooking,writing",,
+crm006,z152f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e,X48153XE-6FE4-41A1-EA38-A186A06228E9,F,central,2481,"reading,biking",1,1519254468
 ```
 
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, `emailsha256` and `googleuid` are allowed multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1,email2"`
