@@ -13,6 +13,114 @@ For Customer Data, you could:
 
 # Customer Data Format
 
+CRM data could include several types of data:
+
+1 . **Customer identification data**:
+
+* `customuid`
+
+  * A mandatory column
+  * Refers to the customer ID in your CRM system.
+
+  * Can be sequential numbers or any random IDs, but it must be unique for each customer
+
+  * One `customuid` must refer to only one customer
+
+* `emailsha256`
+
+  * A mandatory column
+  * Please change the customers' email addresses into lower-case letters, and then transform them into SHA-256 hashed format
+
+* `idfa`
+
+  * An optional column
+  * Represents the users' mobile device IDs
+
+  ###### 
+
+#### 
+
+2 . **Customer feature data**: data to describe a customer, such as age, region, city, interest, income amount, etc.
+
+* Supported data types:
+  * string/text \(Please use prefix `txt_`for the feature names\)
+  * numerical \(Please use prefix `num_`for the feature names\)
+  * array/multi-values \(Please use prefix `attr_`for the feature names\)
+* These are some examples of how to name a feature in the CRM data:
+
+  * Attribute features:
+
+    Describe personal data about customer, such as `txt_city = 'Taipei'`, `num_income = 100`, `num_customer_value = 200`, etc.
+
+  * Categorical features:
+
+    Describe which category each customer belongs to, such as `txt_customer_group = 'A'`, `num_customer_income_group = 1`, etc.
+
+  * Preference features:
+
+    Describe customers' preferences, such as `txt_preference_city = 'Taipei'`, `attr_preference_regions = 'north, south, east'`, etc.
+
+  * Monetary features:
+
+    Describe customers' monetary data. Could be in average, sum, or boolean format. E.g., `num_purchase_amount_monthly = 100`, `num_purchase_amount_last_year = 1000`, `num_purchase_over_1000_last_quarter = 1`, etc.
+
+  * Boolean / flag features
+
+    Describe the customers' status using `1`, `0`, or `null`, where `1` represents `true`, `0` represents `false`, and `null` represents unknown value. E.g., `num_flag_vip`, `num_flag_new_customer`, `num_flag_email_subscriber`, etc.
+
+  * Frequency features
+
+    Describe the customer features based on frequency of an event. Could be in boolean, count, or average format. E.g., `num_visit_last_week = 10`, `num_average_monthly_visit = 7`, etc.
+
+  * Recency features
+
+    Describe the customer features based on recency events. Could be in boolean or numerical data type, such as `num_flag_visit_last_week = 1`, `num_visit_last_time_in_days = 10`, etc.
+
+  ###### 
+
+#### 
+
+3 . **Customer goal data**: data to describe customers' status or value for a specific goal
+
+There are 2 types of customer goal data: `binary goal`, e.g., has or has not purchased, purchased more or less than 500 in last month, etc., and `timestamp goal`, e.g., when was the last purchase, when did the user become a VIP member, etc.
+
+* Binary goal
+
+  * Supported data types
+    All goal values are either `1`, `0`, or `null`.
+    * `goal_conversion_xxx` =&gt; whether the customer has conversion events \(any type of conversion events\)
+    * `goal_purchase_xxx` =&gt; whether the customer has purchase events
+  * These are some examples of how to name a feature in the CRM data:
+
+    * Direct goals, e.g.:
+      * goal\_purchase\_premium\_program = 1 to label that particular customer has purchased the premium program
+    * Product specific goals \(mostly used in cross-selling recommendation scenarios\), e.g.:
+      * goal\_purchase\_product\_abc = 0 to label that particular customer has NOT purchased product abc yet
+    * Frequency goals, e.g.:
+      * `goal_conversion_visit_10_times_last_year = 0` to label that particular customer visited the site less than 10 times last year
+    * Monetary goals, e.g.:
+
+      * goal\_purchase\_average\_amount\_1000\_last\_quarter = 1 to label that particular customer's purchases worth more than 1000 dollars on average last quarter
+
+      ###### 
+
+* Timestamp goal
+
+  * Supported data types  
+    All goal values are either [`Unix time`](https://en.wikipedia.org/wiki/Unix_time) or `null`.
+
+    * `goal_conversion_xxx_timestamp` =&gt; when the customer converted \(any type of conversion events\)
+    * `goal_purchase_xxx_timestamp` =&gt; the last time a particular customer made purchase of something
+
+  * These are some examples of how to name a feature in the CRM data:
+
+    * Direct goals, e.g.:
+      * `goal_conversion_vip_timestamp = 1512011429` to label when the customer became a VIP member
+    * Product specific goals \(mostly used in cross-selling recommendation scenarios\), e.g.:
+      * `goal_conversion_health_column_timestamp = 1512011538` to label when \(last time\) a customer read the an article from health column
+    * Recency goals, e.g.:
+      * `goal_purchase_last_month_timestamp = 1512012954` to label when the customer made last purchase in last month
+      
 The Customer Data Upload API allows you to upload JSON data of your customer information to your Aixon account. For each customer record, there are three types of data: 
 1. identification data
 2. feature data 
