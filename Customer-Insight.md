@@ -27,9 +27,7 @@ You will get the API response then process and import into your CRM customer rec
 ### How to Export Customer Insight 
 You can export customer insight from the following brain prediction results in AIXON if the brain source data includes customer data with customuid, which means the prediction data sources include the customer data you imported from CRM system:
 * Predict Conversions
-* Predict Churn
 * Analyze and Segment Users
-* Expand Reach across Devices
 
 Choose "Export Prediction Insight" when you deploy one of the brains mentioned above. You can locate the option as the image below shows:
  
@@ -40,10 +38,56 @@ After the robot execution is completed, you can download the results via the dow
 
 ***
 ### About Customer Insight
-Predicted customer insight will be updated on weekly basis. 
-Customer Insights include:
-* customuid: Mapping to your `customeruid` from customer data imported to AIXON
-* general topics: Customer interested topics, strings separated by comma (,)
-* use PC in last 7 days: Value as 0 or 1
-* use Mobile in last 7 days: Value as (0 or 1
-* event in last 7 days: Events are the tracking tags installed in client's network. Knowing the customer trigger which event in last 7 days. Column name format as {Event} in {site ID} in last 7 days. Value as (0 or 1) 
+Some notes regarding the prediction insights:
+
+* Predictions will be updated on a weekly basis
+
+* Prediction and insight results will depend on which Brain you use to deploy this Robot
+
+* Predict Conversions output format
+
+  * `customuid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
+
+  * `emailsha256`
+
+  * `idfa`
+
+  * `dmp_id`
+
+  * `conversion score` =&gt; On the granular level, AIXON will rank the users based on their probability to convert. AIXON will then give a score of 100 to user\(s\) in the group with highest probability. Please note that a score of 100 does NOT mean that the user has a probability of 100% to convert.
+
+  * `prediction valid start time`
+
+  * `prediction valid end time`
+
+  * `use PC in last 7 days` =&gt; Binary \(`0` or `1`\)
+
+  * `use mobile in last 7 days` =&gt; Binary \(`0` or `1`\)
+
+  * Events in the last 7 days
+
+    * Events \(e.g., login, view products, add products to cart, etc.\), are based on the tracking tags installed on your site. This insights will give you information whether any user triggered any event in the last 7 days.
+
+    * The column name\(s\) will be: `{event} in {site_id} in the last 7 days`
+
+    * Binary \(`0` or `1`\) 
+
+[[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights.png]]
+
+#### 
+
+* Analyze and Segment Users output format
+
+  * `customuid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
+    * We will only export `customuid`s that have `general topics`
+  * `emailsha256`
+  * `idfa`
+  * `dmp_id`
+  * `general topics` =&gt; String, separated by comma \(,\)
+  * `in-network topics` =&gt; String, separated by comma \(,\)
+
+  * `top 5 custom topics` =&gt; 5 most-frequently-seen custom topics on the granular \(user\) level
+
+  * `keyword timeframe` =&gt; how far into the past we extracted the user's topic interests
+
+[[https://github.com/appier/aixon-api/blob/master/doc_images/analyze_segment_insights.png]]
