@@ -234,13 +234,13 @@ Example:
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -H 'x-node-description: This new node name' \
 >      -d '{
->	"header": ["customuid", "emailsha256", "idfa", "txt_gender", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
+>	"header": ["customuid", "emailsha256", "idfa", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 >	"data": [
->		["crm001", "f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "M", "north", 2135, "cooking, writing", 1, 1514254499],
->		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 1234, "reading, biking", , ],
->		["crm003", "x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "490953XE-6FE4-41A1-EA38-A186A06228E9", "F", "central", 8274, "reading, writing", 1, 1534254485],
->		["crm004", "y252f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "M", "north", 9713, "biking, writing", 1, 1521254435],
->		["crm005", "y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "M", "south", 7291, "cooking,writing", , ]
+>		["crm001", "f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "north", 2135, "cooking, writing", 1, 1514254499],
+>		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "south", 1234, "reading, biking", , ],
+>		["crm003", "x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "490953XE-6FE4-41A1-EA38-A186A06228E9", "central", 8274, "reading, writing", 1, 1534254485],
+>		["crm004", "y252f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "north", 9713, "biking, writing", 1, 1521254435],
+>		["crm005", "y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "south", 7291, "cooking,writing", , ]
 >	      ]
 >       }'
 > ```
@@ -282,13 +282,13 @@ Example:
 >      -H "x-api-key: ${api-key}" \
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -d '{
->	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
+>	"header": ["customuid", "emailsha256", "idfa", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 >	"data": [
->		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1 test1", 1, 0],
->		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2 test2", 0, 1],
->		["customuid6", "6aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "690953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test6 test6", 1, 1],
->		["customuid7", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test7 test7", 0, 1],
->		["customuid8", "82677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "8X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test8 test8", 1, 0]
+>		["crm001", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "north", 5321, "cooking, writing", 1, 1515254499],
+>		["crm002", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "south", 4321, "reading, biking", 1, 1534254485],
+>		["crm006", "6aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "690953XE-6FE4-41A1-EA38-A186A06228E9", "north", 2135, "cooking, writing", 1, 1514254499],
+>		["crm007", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "south", 1234, "reading, biking", , ],
+>		["crm008", "82677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "8X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "north", 9713, "biking, writing", 1, 1521254435]
 >	      ]
 >       }'
 > ```
@@ -335,11 +335,11 @@ Example:
 >      -d '{
 >	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
 >	"data": [
->		["customuid1", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", 0, 1, 0, 0, 1, 0, "test1 test1", 1, 0],
->		["customuid2", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", 0, 1, 0, 0, 1, 0, "test2 test2", 0, 1],
->		["customuid6", "6aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "690953XE-6FE4-41A1-EA38-A186A06228E9", 0, 1, 0, 0, 1, 0, "test6 test6", 1, 1],
->		["customuid7", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", 0, 1, 0, 0, 1, 0, "test7 test7", 0, 1],
->		["customuid8", "82677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "8X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", 0, 1, 0, 0, 1, 0, "test8 test8", 1, 0]
+>   ["crm001", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "M", "north", 5321, "cooking, writing", 1, 1515254499],
+>   ["crm002", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 4321, "reading, biking", 1, 1534254485],
+>   ["crm006", "6aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "690953XE-6FE4-41A1-EA38-A186A06228E9", "M", "north", 2135, "cooking, writing", 1, 1514254499],
+>   ["crm007", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "F", "south", 1234, "reading, biking", , ],
+>   ["crm008", "82677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "8X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "M", "north", 9713, "biking, writing", 1, 1521254435]
 >	      ]
 >       }'
 > ```
