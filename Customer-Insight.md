@@ -16,7 +16,7 @@ Name | Value
 Example:
 > Request
 > ```bash
-> curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/output/${resourceId}" \
+> curl -k -v "https://${AIXON-API-HOST}/api_download/v1/output/${resourceId}" \
 >      -H "x-api-key: ${api-key}" \
 >      -H "Content-Type: application/json; charset=utf-8"
 > ```
