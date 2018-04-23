@@ -80,14 +80,23 @@ Some notes regarding the prediction insights:
 
   * `customuid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
     * We will only export `customuid`s that have `general topics`
+
   * `emailsha256`
+
   * `idfa`
+
   * `dmp_id`
-  * `general topics` =&gt; String, separated by comma \(,\)
-  * `in-network topics` =&gt; String, separated by comma \(,\)
 
-  * `top 5 custom topics` =&gt; 5 most-frequently-seen custom topics on the granular \(user\) level
+  * `Out of network keywords` =&gt; Keywords derived from websites (other than yours) that users visited (String, separated by comma \(,\))
 
-  * `keyword timeframe` =&gt; how far into the past we extracted the user's topic interests
+  * `In network keywords` =&gt; Keywords derived from your websites (String, separated by comma \(,\))
+
+  * `Preset Interest / keywords` => Keywords and group of keywords (interests) pre-set by Appier (Interest / keyword1, keyword2, keyword3, etc.)
+
+  * `My Interest / keywords` => Keywords and group of keywords (interests) customized by you (Interest / keyword1, keyword2, keyword3, etc.)
+
+  * `custom keywords` =&gt; Keywords customized by you (String, separated by comma)
+
+  * `Keyword timeframe` =&gt; how far into the past we extracted the user's topic interests
 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/analyze_segment_insights.png]]
