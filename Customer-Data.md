@@ -17,16 +17,16 @@ CRM data could include several types of data:
 
 1 . **Customer identification data**:
 
-* `customuid`
+* `custom_uid`
 
   * A mandatory column
   * Refers to the customer ID in your CRM system.
 
   * Can be sequential numbers or any random IDs, but it must be unique for each customer
 
-  * One `customuid` must refer to only one customer
+  * One `custom_uid` must refer to only one customer
 
-* `emailsha256`
+* `email_sha256`
 
   * A mandatory column
   * Please change the customers' email addresses into lower-case letters, and then transform them into SHA-256 hashed format
@@ -129,7 +129,7 @@ There are 2 types of customer goal data: `binary goal`, e.g., has or has not pur
 JSON format
 ```
 {
-	"header": ["customuid", "emailsha256", "idfa", "txt_gender", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
+	"header": ["custom_uid", "email_sha256", "idfa", "txt_gender", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 	"data": [
 		["crm001", "f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "M", "north", 2135, "cooking, writing", 1, 1514254499],
 		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 1234, "reading, biking", , ],
@@ -144,7 +144,7 @@ JSON format
 
 CSV format
 ```
-customuid,emailsha256,idfa,txt_gender,txt_region,num_spending,attr_interest,goal_conversion_subscription,goal_conversion_subscription_timestamp
+custom_uid, email_sha256, idfa, txt_gender, txt_region, num_spending, attr_interest, goal_conversion_subscription, goal_conversion_subscription_timestamp
 crm001,f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY,M,north,2135,"cooking,writing",1,1514254499
 crm002,"7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7,a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e",72XX41DB-FEX1-3446-A019-FEB8F2AFE839,F,south,1234,"reading,biking",,
 crm003,x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,490953XE-6FE4-41A1-EA38-A186A06228E9,F,central,8274,"reading,writing",1,1534254485
@@ -153,7 +153,7 @@ crm005,y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,0X5AX1FA
 crm006,z152f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e,X48153XE-6FE4-41A1-EA38-A186A06228E9,F,central,2481,"reading,biking",1,1519254468
 ```
 
-* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, `emailsha256` and `googleuid` are allowed multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1,email2"`
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, `email_sha256` and `google_uid` are allowed multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1, email2"`
 * If you have any missing values, please keep it empty in csv format or use `null` in json format. Please refer to the emailsha256 field in the example
 
 ***
@@ -234,7 +234,7 @@ Example:
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -H 'x-node-description: This new node name' \
 >      -d '{
->	"header": ["customuid", "emailsha256", "idfa", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
+>	"header": ["custom_uid", "email_sha256", "idfa", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 >	"data": [
 >		["crm001", "f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "north", 2135, "cooking, writing", 1, 1514254499],
 >		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "south", 1234, "reading, biking", , ],
@@ -282,7 +282,7 @@ Example:
 >      -H "x-api-key: ${api-key}" \
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -d '{
->	"header": ["customuid", "emailsha256", "idfa", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
+>	"header": ["custom_uid", "email_sha256", "idfa", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 >	"data": [
 >		["crm001", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "north", 5321, "cooking, writing", 1, 1515254499],
 >		["crm002", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "south", 4321, "reading, biking", 1, 1534254485],
@@ -306,7 +306,7 @@ Example:
 ### Description
 You can use PATCH /csv-upload/${resourceId} to manage incremental data update. The `${resourceId}` here is the resource_ID you got before when creating a new customer data cell.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The `${resourceId}` is data cell id. The `${resourceId}` could be retrieved from create customer data API response or customer data cell URL in AIXON. In this example, the RESOURCE_ID is `example000data000cell000resource000id`.
-* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] For existing `customuid` data, this API will update the original customer record. For new `customuid` data, this API will append new customer record into the data cell. In this example, the existing `customuid1` and `customuid2` will be updated. The `customuid6`, `customuid7` and `customuid8` will be appended into customer data cell.
+* [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] For existing `customuid` data, this API will update the original customer record. For new `customuid` data, this API will append new customer record into the data cell. In this example, the existing `crm001` and `crm002` will be updated. The `crm006`, `crm007` and `crm008` will be appended into customer data cell.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The column counts, names and orders must be exactly the same with what you uploaded before. If they are different, please use Create a New API Upload Data instead.
 
 ***
@@ -333,7 +333,7 @@ Example:
 >      -H "x-api-key: ${api-key}" \
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -d '{
->	"header": ["customuid", "emailsha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
+>	"header": ["custom_uid", "email_sha256", "idfa", "num_a", "num_b", "num_c", "num_d", "num_e", "num_f", "txt_g", "goal_conversion_abc", "goal_purchase_xyz"],
 >	"data": [
 >   ["crm001", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "M", "north", 5321, "cooking, writing", 1, 1515254499],
 >   ["crm002", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 4321, "reading, biking", 1, 1534254485],

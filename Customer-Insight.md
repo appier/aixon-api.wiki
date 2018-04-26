@@ -46,9 +46,9 @@ Some notes regarding the prediction insights:
 
 * Predict Conversions output format
 
-  * `customuid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
+  * `custom_uid` =&gt; Derived from the `custom_uid` in the CRM data you used for this Robot
 
-  * `emailsha256`
+  * `email_sha256`
 
   * `idfa`
 
@@ -78,10 +78,10 @@ Some notes regarding the prediction insights:
 
 * Analyze and Segment Users output format
 
-  * `customuid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
-    * We will only export `customuid`s that have `general topics`
+  * `custom_uid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
+    * We will only export `custom_uid`s that have `general topics`
 
-  * `emailsha256`
+  * `email_sha256`
 
   * `idfa`
 
@@ -95,7 +95,7 @@ Some notes regarding the prediction insights:
 
   * `My Interest / keywords` => Keywords and group of keywords (interests) customized by you (Interest / keyword1, keyword2, keyword3, etc.)
 
-  * `custom keywords` =&gt; Keywords customized by you (String, separated by comma)
+  * `Custom keywords` =&gt; Keywords customized by you (String, separated by comma)
 
   * `Keyword timeframe` =&gt; how far into the past we extracted the user's topic interests
 
