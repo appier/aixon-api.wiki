@@ -37,19 +37,6 @@ Example:
 You will get the API response then process and import into your CRM customer records.
 
 ***
-### How to Export Customer Insight 
-You can export customer insight from the following brain prediction results in AIXON if the brain source data includes customer data with customuid, which means the prediction data sources include the customer data you imported from CRM system:
-* Predict Conversions
-* Analyze and Segment Users
-
-Choose "Export Prediction Insight" when you deploy one of the brains mentioned above. You can locate the option as the image below shows:
- 
-[[https://github.com/appier/aixon-api/blob/master/doc_images/select_export.png]]
-
-After the robot execution is completed, you can download the results via the download link in the Robot detail page or API-Download endpoint as the image below shows. 
-[[https://github.com/appier/aixon-api/blob/master/doc_images/export_insight.png]]
-
-***
 ### About Customer Insight
 Some notes regarding the prediction insights:
 
@@ -57,7 +44,7 @@ Some notes regarding the prediction insights:
 
 * Prediction and insight results will depend on which Brain you use to deploy this Robot
 
-* Predict Conversions output format
+* Predict Conversions output structures
 
   * `custom_uid` =&gt; Derived from the `custom_uid` in the CRM data you used for this Robot
 
@@ -77,7 +64,11 @@ Some notes regarding the prediction insights:
 
   * `use mobile in last 7 days` =&gt; Binary \(`0` or `1`\) 
 
+CSV
 [[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights.png]]
+
+JSON
+[[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights_json.png]]
 
 #### 
 
