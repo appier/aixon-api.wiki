@@ -75,15 +75,7 @@ Some notes regarding the prediction insights:
 
   * `use PC in last 7 days` =&gt; Binary \(`0` or `1`\)
 
-  * `use mobile in last 7 days` =&gt; Binary \(`0` or `1`\)
-
-  * Events in the last 7 days
-
-    * Events \(e.g., login, view products, add products to cart, etc.\), are based on the tracking tags installed on your site. This insights will give you information whether any user triggered any event in the last 7 days.
-
-    * The column name\(s\) will be: `{event} in {site_id} in the last 7 days`
-
-    * Binary \(`0` or `1`\) 
+  * `use mobile in last 7 days` =&gt; Binary \(`0` or `1`\) 
 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights.png]]
 
@@ -104,9 +96,9 @@ Some notes regarding the prediction insights:
 
   * `In network keywords` =&gt; Keywords derived from your websites (String, separated by comma \(,\))
 
-  * `Preset Interest / keywords` => Keywords and group of keywords (interests) pre-set by Appier (Interest / keyword1, keyword2, keyword3, etc.)
+  * `Preset Interest` => Groups of keywords that were pre-set by Appier (String, separated by comma \(,\))
 
-  * `My Interest / keywords` => Keywords and group of keywords (interests) customized by you (Interest / keyword1, keyword2, keyword3, etc.)
+  * `My Interest` => Groups of keywords customized by you (String, separated by comma \(,\))
 
   * `Custom keywords` =&gt; Keywords customized by you (String, separated by comma)
 
