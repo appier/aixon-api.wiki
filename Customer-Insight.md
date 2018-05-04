@@ -37,6 +37,7 @@ Example:
 You will get the API response then process and import into your CRM customer records.
 
 ***
+
 ### About Customer Insight
 Some notes regarding the prediction insights:
 
@@ -45,6 +46,8 @@ Some notes regarding the prediction insights:
 * Prediction and insight results will depend on which Brain you use to deploy this Robot
 
 * For the JSON output under `Analyze&Segment Users` Brain, we also provide the keywords result under each interest.
+
+***
 
 ### `Predict Conversions` Output Structures
 
@@ -74,7 +77,7 @@ JSON:
 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights_json.png]]
 
-#
+***
 
 ### `Analyze&Segment Users` Output Structures
 
