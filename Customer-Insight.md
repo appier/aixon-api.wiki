@@ -85,17 +85,19 @@ JSON:
 
   * `dmp_id`
 
-  * `Out of network keywords` =&gt; Keywords derived from websites (other than yours) that users visited (String, separated by comma \(,\))
+  * `Out of network keywords` =&gt; Keywords derived from websites (other than yours) that users visited
 
-  * `In network keywords` =&gt; Keywords derived from your websites (String, separated by comma \(,\))
+  * `In network keywords` =&gt; Keywords derived from your websites
 
-  * `Preset Interest` => Groups of keywords that were pre-set by Appier (String, separated by comma \(,\))
+  * `Preset Interest` => Groups of keywords that were pre-set by Appier
 
-  * `My Interest` => Groups of keywords customized by you (String, separated by comma \(,\))
+  * `My Interest` => Groups of keywords customized by you
 
-  * `Custom keywords` =&gt; Keywords customized by you (String, separated by comma)
+  * `Custom keywords` =&gt; Keywords customized by you
 
   * `Keyword timeframe` =&gt; how far into the past we extracted the user's topic interests
+
+* In the JSON output, we also provide the keywords result under each interest.
 
 CSV:
 
