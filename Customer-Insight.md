@@ -44,7 +44,9 @@ Some notes regarding the prediction insights:
 
 * Prediction and insight results will depend on which Brain you use to deploy this Robot
 
-* Predict Conversions output structures
+* For the JSON output under `Analyze&Segment Users` Brain, we also provide the keywords result under each interest.
+
+### `Predict Conversions` Output Structures
 
   * `custom_uid` =&gt; Derived from the `custom_uid` in the CRM data you used for this Robot
 
@@ -72,9 +74,9 @@ JSON:
 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights_json.png]]
 
-#### 
+#
 
-* Analyze and Segment Users output format
+### `Analyze&Segment Users` Output Structures
 
   * `custom_uid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
     * We will only export `custom_uid`s that have `general topics`
@@ -96,8 +98,6 @@ JSON:
   * `Custom keywords` =&gt; Keywords customized by you
 
   * `Keyword timeframe` =&gt; how far into the past we extracted the user's topic interests
-
-* In the JSON output, we also provide the keywords result under each interest.
 
 CSV:
 
