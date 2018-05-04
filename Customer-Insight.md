@@ -64,11 +64,11 @@ Some notes regarding the prediction insights:
 
   * `use mobile in last 7 days` =&gt; Binary \(`0` or `1`\) 
 
-CSV
+CSV:
 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights.png]]
 
-JSON
+JSON:
 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/predict_conversions_insights_json.png]]
 
@@ -97,7 +97,10 @@ JSON
 
   * `Keyword timeframe` =&gt; how far into the past we extracted the user's topic interests
 
-CSV
+CSV:
+
 [[https://github.com/appier/aixon-api/blob/master/doc_images/analyze_segment_insights.png]]
 
-JSON
+JSON:
+
+[[https://github.com/appier/aixon-api/blob/master/doc_images/analyze_segment_insights_json.png]]
