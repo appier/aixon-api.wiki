@@ -13,12 +13,25 @@ Name | Value
 **HTTP Method** | GET 
 **URL** | https://${AIXON-API-HOST}/api_download/v1/output/${resourceId}
 
+Currently we support two kinds of output format: CSV (default) and JSON.
+
 Example:
+
+1. CSV (default output)
 > Request
 > ```bash
-> curl -k -v "https://${AIXON-API-HOST}/api_download/v1/output/${resourceId}" \
+> curl -k -v "https://aixon.appier.com/api_download/v1/output/${resourceId}" \
 >      -H "x-api-key: ${api-key}" \
->      -H "Content-Type: application/json; charset=utf-8"
+>      -o output.csv
+> ```
+
+2. JSON
+> Request
+> ```bash
+> curl -k -v "https://aixon.appier.com/api_download/v1/output/${resourceId}" \
+>      -H "x-api-key: ${api-key}" \
+>      -H "file-format: json"
+>      -o output.json
 > ```
 
 You will get the API response then process and import into your CRM customer records.
