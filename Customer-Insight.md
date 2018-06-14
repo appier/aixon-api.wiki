@@ -51,13 +51,13 @@ Some notes regarding the prediction insights:
 
 ### `Predict Conversions` Output Structures
 
-  * `custom_uid` =&gt; Derived from the `custom_uid` in the CRM data you used for this Robot
+  * `customuid` =&gt; Derived from the `custom_uid` in the CRM data you used for this Robot
 
-  * `email_sha256`
+  * `emailsha256`
 
   * `idfa`
 
-  * `dmp_id`
+  * `dmpid`
 
   * `conversion score` =&gt; On the granular level, AIXON will rank the users based on their probability to convert. AIXON will then give a score of 100 to user\(s\) in the group with highest probability. Please note that a score of 100 does NOT mean that the user has a probability of 100% to convert.
 
@@ -81,14 +81,14 @@ JSON:
 
 ### `Analyze&Segment Users` Output Structures
 
-  * `custom_uid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
+  * `customuid` =&gt; Derived from the `customuid` in the CRM data you used for this Robot
     * We will only export `custom_uid`s that have `general topics`
 
-  * `email_sha256`
+  * `emailsha256`
 
   * `idfa`
 
-  * `dmp_id`
+  * `dmpid`
 
   * `Out of network keywords` =&gt; Keywords derived from websites (other than yours) that users visited
 
