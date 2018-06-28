@@ -274,7 +274,7 @@ Once the API received the update request, AIXON will queue the update in schedul
 Name | Value
 --- | ---
 **HTTP Method** | PATCH
-**URL** | https://${api-url}/api_upload/v1/csv-upload/${resourceId} 
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/csv-upload/${resourceId} 
 
 Example:
 > Request
@@ -325,7 +325,7 @@ Once the API received the update request, AIXON will queue the update in schedul
 Name | Value
 --- | ---
 **HTTP Method** | PUT
-**URL** | https://${api-url}/api_upload/v1/csv-upload/${resourceId} 
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/csv-upload/${resourceId} 
 
 Example:
 > Request
