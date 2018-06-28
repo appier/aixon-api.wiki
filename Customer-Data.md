@@ -224,12 +224,13 @@ Name | Value
 --- | ---
 **HTTP Method** | PUT
 **HTTP Header** | x-node-description
-**URL** | https://${api-url}/api_upload/v1/csv-upload
+**URL** | https://${AIXON-API-HOST}/api_upload/v1/csv-upload
 
 Example:
 > Request
 > ```bash
 > curl -k -v "https://${AIXON-API-HOST}/api_upload/v1/csv-upload" \
+>      -X PUT \
 >      -H "x-api-key: ${api-key}" \
 >      -H "Content-Type: application/json; charset=utf-8" \
 >      -H 'x-node-description: This new node name' \
