@@ -30,7 +30,7 @@ Example:
 > ```bash
 > curl -k -v "https://aixon.appier.com/api_download/v1/output/${resourceId}" \
 >      -H "x-api-key: ${api-key}" \
->      -H "file-format: json"
+>      -H "file-format: json" \
 >      -o output.json
 > ```
 
