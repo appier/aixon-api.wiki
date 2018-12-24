@@ -28,7 +28,7 @@ CRM data could include several types of data:
 
 * `emailsha256`
 
-  * A mandatory column
+  * An optional column
   * Please change the customers' email addresses into lower-case letters, and then transform them into SHA-256 hashed format
 
 * `idfa`
@@ -92,14 +92,22 @@ There are 2 types of customer goal data: `binary goal`, e.g., has or has not pur
 
   * Supported data types
     All goal values are either `1` or `null`.
-    * `goal_conversion_xxx` =&gt; whether the customer has conversion events \(any type of conversion events\)
-    * `goal_purchase_xxx` =&gt; whether the customer has purchase events
+  * You can only name your CRM data with these prefixes:
+
+    * `goal_no_visit_xxx` whether the user visited a property or not
+    * `goal_churn_xxx` whether the user has churned, has a chance of churning, or has not churned
+    * `goal_loyal_xxx` whether the user is a loyal customer
+    * `goal_action_xxx` whether the user has accomplished an action
+    * `goal_click_xxx` whether the user has clicked on desired property
+    * `goal_pageview_xxx` whether the user has page views on desired property or how many
+    * `goal_conversion_xxx` whether the customer has conversion events \(any type of conversion events\)
+    * `goal_purchase_xxx` whether the customer has purchase events
   * These are some examples of how to name a feature in the CRM data:
 
     * Direct goals, e.g.:
       * `goal_purchase_premium_program = 1` to label that particular customer has purchased the premium program
     * Product specific goals \(mostly used in cross-selling recommendation scenarios\), e.g.:
-      * `goal_purchase_product_abc = null` to label that particular customer has NOT purchased product abc yet
+      * `goal_purchase_product_abc = 0` to label that particular customer has NOT purchased product abc yet
     * Frequency goals, e.g.:
       * `goal_conversion_visit_10_times_last_year = null` to label that particular customer visited the site less than 10 times last year
     * Monetary goals, e.g.:
