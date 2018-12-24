@@ -70,7 +70,7 @@ CRM data could include several types of data:
 
   * Boolean / flag features
 
-    Describe the customers' status using `1` or `null`, where `1` represents `true`, and `null` represents `false`. E.g., `num_flag_vip`, `num_flag_new_customer`, `num_flag_email_subscriber`, etc.
+    Describe the customers' status using `1` or `0`, where `1` represents `true`, and `0` represents `false`. E.g., `num_flag_vip`, `num_flag_new_customer`, `num_flag_email_subscriber`, etc.
 
   * Frequency features
 
@@ -91,7 +91,7 @@ There are 2 types of customer goal data: `binary goal`, e.g., has or has not pur
 * Binary goal
 
   * Supported data types
-    All goal values are either `1` or `null`.
+    All goal values are either 1, 0, or leave value empty (to indicate missing values).
   * You can only name your CRM data with these prefixes:
 
     * `goal_no_visit_xxx` whether the user visited a property or not
@@ -107,9 +107,9 @@ There are 2 types of customer goal data: `binary goal`, e.g., has or has not pur
     * Direct goals, e.g.:
       * `goal_purchase_premium_program = 1` to label that particular customer has purchased the premium program
     * Product specific goals \(mostly used in cross-selling recommendation scenarios\), e.g.:
-      * `goal_purchase_product_abc = 0` to label that particular customer has NOT purchased product abc yet
+      * `goal_purchase_product_abc = ''` (empty value) to label that particular customer has NOT purchased product abc yet
     * Frequency goals, e.g.:
-      * `goal_conversion_visit_10_times_last_year = null` to label that particular customer visited the site less than 10 times last year
+      * `goal_conversion_visit_10_times_last_year = 0` to label that particular customer visited the site less than 10 times last year
     * Monetary goals, e.g.:
 
       * `goal_purchase_average_amount_1000_last_quarter = 1` to label that particular customer's purchases worth more than 1000 dollars on average last quarter
@@ -119,7 +119,7 @@ There are 2 types of customer goal data: `binary goal`, e.g., has or has not pur
 * Timestamp goal
 
   * Supported data types  
-    All goal values are either [`Unix time`](https://en.wikipedia.org/wiki/Unix_time) (`integer`, not `float`) or `null`. Use `null` when the particular customer has not achieved the particular goal yet.
+    All goal values are either [`Unix time`](https://en.wikipedia.org/wiki/Unix_time) (`integer`, not `float`), 0, or leave value empty (to indicate missing values).
 
     * `goal_conversion_xxx_timestamp` =&gt; when the customer converted \(any type of conversion events\)
     * `goal_purchase_xxx_timestamp` =&gt; the last time a particular customer made purchase of something
@@ -140,10 +140,10 @@ JSON format
 	"header": ["customuid", "emailsha256", "idfa", "txt_gender", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 	"data": [
 		["crm001", "f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "M", "north", 2135, "cooking, writing", 1, 1514254499],
-		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 1234, "reading, biking", null, null],
+		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 1234, "reading, biking", ,],
 		["crm003", "x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "490953XE-6FE4-41A1-EA38-A186A06228E9", "F", "central", 8274, "reading, writing", 1, 1534254485],
 		["crm004", "y252f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "M", "north", 9713, "biking, writing", 1, 1521254435],
-		["crm005", "y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "M", "south", 7291, "cooking,writing", null, null],
+		["crm005", "y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "M", "south", 7291, "cooking,writing", ,],
 		["crm006", "z152f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "X48153XE-6FE4-41A1-EA38-A186A06228E9", "F", "central", 2481, "reading, biking", 1, 1519254468]
 	]
 }
@@ -154,15 +154,15 @@ CSV format
 ```
 customuid, emailsha256, idfa, txt_gender, txt_region, num_spending, attr_interest, goal_conversion_subscription, goal_conversion_subscription_timestamp
 crm001,f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY,M,north,2135,"cooking,writing",1,1514254499
-crm002,"7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7,a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e",72XX41DB-FEX1-3446-A019-FEB8F2AFE839,F,south,1234,"reading,biking",null,null
+crm002,"7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7,a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e",72XX41DB-FEX1-3446-A019-FEB8F2AFE839,F,south,1234,"reading,biking",,
 crm003,x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,490953XE-6FE4-41A1-EA38-A186A06228E9,F,central,8274,"reading,writing",1,1534254485
 crm004,y252f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e,YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA,M,north,9713,"biking,writing",1,1521254435
-crm005,y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74,M,south,7291,"cooking,writing",null,null
+crm005,y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a,0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74,M,south,7291,"cooking,writing",,
 crm006,z152f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e,X48153XE-6FE4-41A1-EA38-A186A06228E9,F,central,2481,"reading,biking",1,1519254468
 ```
 
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] `idfa`, `email`, and `emailsha256` are allowed to use multiple values, please use `,` to separate them and use `"` to quote them, ex: `"email1, email2"`
-* If you have any missing values, please keep it empty in csv format or use `null` in json format. Please refer to the emailsha256 field in the example
+* If you have any missing values, please keep it empty. Please refer to the emailsha256 field in the example
 
 ***
 # Query All Customer Data Resources
@@ -246,10 +246,10 @@ Example:
 >	"header": ["customuid", "emailsha256", "idfa", "txt_region", "num_spending", "attr_interest", "goal_conversion_subscription", "goal_conversion_subscription_timestamp"],
 >	"data": [
 >		["crm001", "f660ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "north", 2135, "cooking, writing", 1, 1514254499],
->		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "south", 1234, "reading, biking", null, null],
+>		["crm002", "7599502b735425943fffc167b4c9cfb072d028c109ee07501c8711a4fe0e12e7, a862f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "south", 1234, "reading, biking", ,],
 >		["crm003", "x980ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "490953XE-6FE4-41A1-EA38-A186A06228E9", "central", 8274, "reading, writing", 1, 1534254485],
 >		["crm004", "y252f0e6ac9ce4c636cc9a49b621215ae0e9bace8f7964e8486205c9f0f2079e", "YYX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "north", 9713, "biking, writing", 1, 1521254435],
->		["crm005", "y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "south", 7291, "cooking,writing", null, null]
+>		["crm005", "y970ab912ec121d1b1e928a0bb4bc61b15f5ad44d5efdc4e1c92a25e99b8e44a", "0X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "south", 7291, "cooking,writing", ,]
 >	      ]
 >       }'
 > ```
@@ -296,7 +296,7 @@ Example:
 >		["crm001", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "north", 5321, "cooking, writing", 1, 1515254499],
 >		["crm002", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "south", 4321, "reading, biking", 1, 1534254485],
 >		["crm006", "6aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "690953XE-6FE4-41A1-EA38-A186A06228E9", "north", 2135, "cooking, writing", 1, 1514254499],
->		["crm007", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "south", 1234, "reading, biking", null, null],
+>		["crm007", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "south", 1234, "reading, biking", ,],
 >		["crm008", "82677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "8X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "north", 9713, "biking, writing", 1, 1521254435]
 >	      ]
 >       }'
@@ -347,7 +347,7 @@ Example:
 >   ["crm001", "2b96e23f4121c0d939da02ac6c842ee508496d0de2bfbc37ad6c3fe1c161d618", "D14C3XX6-6FXF-413F-B7D6-70B458A7EIYY", "M", "north", 5321, "cooking, writing", 1, 1515254499],
 >   ["crm002", "c4d745d3e1d5ac1f18fa3d53b995d855fdbab061ecf9572dd7304393ba91f69c", "72XX41DB-FEX1-3446-A019-FEB8F2AFE839", "F", "south", 4321, "reading, biking", 1, 1534254485],
 >   ["crm006", "6aaebdb23a633cf5c6f60d010628ad79f7777673d64bbe210fba83149d936919", "690953XE-6FE4-41A1-EA38-A186A06228E9", "M", "north", 2135, "cooking, writing", 1, 1514254499],
->   ["crm007", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "F", "south", 1234, "reading, biking", null, null],
+>   ["crm007", "772262ec751ad9da00ae41f4adf959e4a765511f9fd751e72cb37581888be3a4", "7YX4CXXX-DXXF-FX3F-AXD6-90BX58A7GEXA", "F", "south", 1234, "reading, biking", ,],
 >   ["crm008", "82677c9ab3e3e907214afe7bdd880c2a5f5e19873613f6ad285a39921905ac26", "8X5AX1FA-EY2E-4XB6-8262-67Y6F8Y4DD74", "M", "north", 9713, "biking, writing", 1, 1521254435]
 >	      ]
 >       }'
@@ -367,5 +367,5 @@ Example:
 You can use PUT /csv-upload/${resourceId} to overwrite the original data cell and add columns. The `${resourceId}` here is the resource_ID you got before when creating a new customer data cell.
 * [[https://github.com/appier/aixon-api/blob/master/doc_images/warning.png|alt=octocat]] The `${resourceId}` is data cell id. The `${resourceId}` could be retrieved from create customer data API response or customer data cell URL in AIXON. In this example, the RESOURCE_ID is `example000data000cell000resource000id`.
 * You could only add new column. All the original columns MUST be kept.
-* You cannot remove the original column. If you do NOT have the values for the original column, just leave the value as null.
+* You cannot remove the original column. If you do NOT have the values for the original column, just leave the value empty.
 * You cannot rename the original column. 
