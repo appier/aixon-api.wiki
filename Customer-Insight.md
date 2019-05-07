@@ -109,3 +109,11 @@ CSV:
 JSON:
 
 [[https://github.com/appier/aixon-api/blob/master/doc_images/analyze_segment_insights_json.png]]
+
+Note: After downloading the file in the terminal, you will see the information displayed by HTTP with most of which is the standard HTTP headers. 
+
+Pleaser refer to [this wiki](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) for detailed definition of each field. Additionally, there are 3 fields not covered and are explained as:
+
+* Robot-finish-date: The time this Robot completed 
+* Total-export-count: The total count of the output data 
+* Used-db-date: Recent Persona DB update time
