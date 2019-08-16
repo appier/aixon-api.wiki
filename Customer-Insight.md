@@ -117,3 +117,12 @@ Pleaser refer to [this wiki](https://en.wikipedia.org/wiki/List_of_HTTP_header_f
 * Robot-finish-date: The time this Robot completed 
 * Total-export-count: The total count of the output data 
 * Used-db-date: Recent Persona DB update time
+
+More header options to retrieve Insights with
+* Files will be transferred by gz file
+* The downloaded file by default will be kept as-is (input -H "file-format: json" in header, and downloaded file will be .json)
+* We built additional 4 options in the header for your preferences;
+1. `-H "file-format: json" -H "Accept-Encoding: gzip"`: file format download in .json.gz
+2. `-H "file-format: csv" -H "Accept-Encoding: gzip"`: file format download in .csv.gz
+3. `-H "file-format: json" -H "Accept-Encoding: identity"`: file format download in .json
+4. `-H "file-format: csv" -H "Accept-Encoding: identity"`: file format download in .csv
