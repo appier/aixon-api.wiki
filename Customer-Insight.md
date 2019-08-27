@@ -114,9 +114,9 @@ Note: After downloading the file, you will see the information displayed by HTTP
 
 Pleaser refer to [this wiki](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) for detailed definition of each field. Additionally, there are 3 fields not covered and are explained as:
 
-* Robot-finish-date: The time this Robot completed 
+* Robot-finish-date: The latest date Robot finished processing
 * Total-export-count: The total count of the output data 
-* Used-db-date: Recent Persona DB update time
+* Used-db-date: The latest date of Aixon deployment for new Persona (Cassandra) version
 
 ### There are also more header options to retrieve Insights with:
 * Files will be transferred by gz file
