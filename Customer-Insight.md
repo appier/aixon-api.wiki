@@ -117,6 +117,7 @@ Pleaser refer to [this wiki](https://en.wikipedia.org/wiki/List_of_HTTP_header_f
 * Robot-finish-date: The latest date Robot finished processing
 * Total-export-count: The total count of the output data 
 * Used-db-date: The latest date of Persona (Cassandra) version used by Robot
+This used-db-date result is queried when the robot robot-finish-date finishes processing and thus both of these dates are closely connected. For example, today is 0828 but we saw used-db-date as 0827, this does not mean that the persona db died on 0828 but is just that the latest persona DB query date was 0827. Since Robots does not have a fixed end processing time and could finish processing before persona DB finished deployment so we can’t take used-db-date to understand persona db status.
 
 ### There are also more header options to retrieve Insights with:
 * Files will be transferred by gz file
