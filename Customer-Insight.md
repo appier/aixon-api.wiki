@@ -116,7 +116,7 @@ Pleaser refer to [this wiki](https://en.wikipedia.org/wiki/List_of_HTTP_header_f
 
 * Robot-finish-date: The latest date Robot finished processing
 * Total-export-count: The total count of the output data 
-* Used-db-date: The latest date of Aixon deployment for new Persona (Cassandra) version
+* Used-db-date: The latest date of Persona (Cassandra) version used by Robot
 
 ### There are also more header options to retrieve Insights with:
 * Files will be transferred by gz file
