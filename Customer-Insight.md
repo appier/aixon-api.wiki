@@ -127,3 +127,4 @@ This used-db-date result is queried when the robot robot-finish-date finishes pr
 2. `-H "file-format: csv" -H "Accept-Encoding: gzip"`: file format download in .csv.gz
 3. `-H "file-format: json" -H "Accept-Encoding: identity"`: file format download in .json
 4. `-H "file-format: csv" -H "Accept-Encoding: identity"`: file format download in .csv
+* There is a checksum response as well that you can verify for data integrity
