@@ -112,10 +112,11 @@ JSON:
 
 Note: After downloading the file, you will see the information displayed by HTTP with most of which is the standard HTTP headers. 
 
-Pleaser refer to [this wiki](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) for detailed definition of each field. Additionally, there are 3 fields not covered and are explained as:
+Pleaser refer to [this wiki](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) for detailed definition of each field. Additionally, there are additional headers:
 
-* Robot-finish-date: The latest date Robot finished processing
-* Total-export-count: The total count of the output data 
+* aixon-db-deployment: This is the timestamp for when Aixon persona DB deployment completes per region (YYYY-MM-DD HH:MM for specific region)
+* robot-finish-timestamp: This is the timestamp for when robot finishes processing (YYYY-MM-DD HH:MM)
+* file-status: This is to check if csv/json file output node is processing or finished today (“in-progress” or “finished”)
 * Used-db-date: The latest date of Persona (Cassandra) version used by Robot
 This used-db-date result is queried when the robot robot-finish-date finishes processing and thus both of these dates are closely connected. For example, today is 0828 but we saw used-db-date as 0827, this does not mean that the persona db died on 0828 but is just that the latest persona DB query date was 0827. Since Robots does not have a fixed end processing time and could finish processing before persona DB finished deployment so we can’t take used-db-date to understand persona db status.
 
